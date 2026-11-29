@@ -1,0 +1,90 @@
+{
+  "url": "https://www.douyin.com/video/7706862109681847552",
+  "platform": "douyin",
+  "kind": "video",
+  "title": "Fable 5.2 渲了片油彩极光，提着灯就能走进去 整片夜空都是厚油彩，极光大概四万笔刷上去的。人往前走，笔触钉在树上、钉在山上，跟着一起动。提着灯从雪松林走到湖边，山脚下还有间亮灯的小屋，门开着能进去。Fable 5.2 做的，Three.js 渲的，浏览器里就能玩。#Fable5․2 #ThreeJS #AI做游戏 #VibeCoding #极光",
+  "author": "阿提笔记",
+  "description": "Fable 5.2 渲了片油彩极光，提着灯就能走进去 整片夜空都是厚油彩，极光大概四万笔刷上去的。人往前走，笔触钉在树上、钉在山上，跟着一起动。提着灯从雪松林走到湖边，山脚下还有间亮灯的小屋，门开着能进去。Fable 5.2 做的，Three.js 渲的，浏览器里就能玩。#Fable5․2 #ThreeJS #AI做游戏 #VibeCoding #极光",
+  "music": "@阿提笔记创作的原声",
+  "stats": {
+    "digg_count": 3161,
+    "comment_count": 1091,
+    "share_count": 345,
+    "collect_count": 448
+  },
+  "duration": 17.86,
+  "duration_h": "00:18",
+  "size": "1920x1080",
+  "video": "C:\\Users\\cronu\\Documents\\Workspace\\vidsum_out\\Fable_5.2_渲了片油彩极光，提着灯就能走进去_整片夜空都_7706862109681847552\\source.mp4",
+  "workdir": "C:\\Users\\cronu\\Documents\\Workspace\\vidsum_out\\Fable_5.2_渲了片油彩极光，提着灯就能走进去_整片夜空都_7706862109681847552",
+  "frames": [
+    {
+      "idx": 1,
+      "t": 0.0,
+      "ts": "00:00",
+      "file": "C:\\Users\\cronu\\Documents\\Workspace\\vidsum_out\\Fable_5.2_渲了片油彩极光，提着灯就能走进去_整片夜空都_7706862109681847552\\frames\\k01_00m00s.jpg"
+    },
+    {
+      "idx": 2,
+      "t": 2.0,
+      "ts": "00:02",
+      "file": "C:\\Users\\cronu\\Documents\\Workspace\\vidsum_out\\Fable_5.2_渲了片油彩极光，提着灯就能走进去_整片夜空都_7706862109681847552\\frames\\k02_00m02s.jpg"
+    },
+    {
+      "idx": 3,
+      "t": 4.0,
+      "ts": "00:04",
+      "file": "C:\\Users\\cronu\\Documents\\Workspace\\vidsum_out\\Fable_5.2_渲了片油彩极光，提着灯就能走进去_整片夜空都_7706862109681847552\\frames\\k03_00m04s.jpg"
+    },
+    {
+      "idx": 4,
+      "t": 6.0,
+      "ts": "00:06",
+      "file": "C:\\Users\\cronu\\Documents\\Workspace\\vidsum_out\\Fable_5.2_渲了片油彩极光，提着灯就能走进去_整片夜空都_7706862109681847552\\frames\\k04_00m06s.jpg"
+    },
+    {
+      "idx": 5,
+      "t": 8.5,
+      "ts": "00:08",
+      "file": "C:\\Users\\cronu\\Documents\\Workspace\\vidsum_out\\Fable_5.2_渲了片油彩极光，提着灯就能走进去_整片夜空都_7706862109681847552\\frames\\k05_00m08s.jpg"
+    },
+    {
+      "idx": 6,
+      "t": 10.5,
+      "ts": "00:10",
+      "file": "C:\\Users\\cronu\\Documents\\Workspace\\vidsum_out\\Fable_5.2_渲了片油彩极光，提着灯就能走进去_整片夜空都_7706862109681847552\\frames\\k06_00m10s.jpg"
+    },
+    {
+      "idx": 7,
+      "t": 12.5,
+      "ts": "00:12",
+      "file": "C:\\Users\\cronu\\Documents\\Workspace\\vidsum_out\\Fable_5.2_渲了片油彩极光，提着灯就能走进去_整片夜空都_7706862109681847552\\frames\\k07_00m12s.jpg"
+    },
+    {
+      "idx": 8,
+      "t": 14.5,
+      "ts": "00:14",
+      "file": "C:\\Users\\cronu\\Documents\\Workspace\\vidsum_out\\Fable_5.2_渲了片油彩极光，提着灯就能走进去_整片夜空都_7706862109681847552\\frames\\k08_00m14s.jpg"
+    },
+    {
+      "idx": 9,
+      "t": 16.5,
+      "ts": "00:16",
+      "file": "C:\\Users\\cronu\\Documents\\Workspace\\vidsum_out\\Fable_5.2_渲了片油彩极光，提着灯就能走进去_整片夜空都_7706862109681847552\\frames\\k09_00m16s.jpg"
+    }
+  ],
+  "contact_sheet": "C:\\Users\\cronu\\Documents\\Workspace\\vidsum_out\\Fable_5.2_渲了片油彩极光，提着灯就能走进去_整片夜空都_7706862109681847552\\contact_sheet.jpg",
+  "audio_chunks": [
+    {
+      "idx": 1,
+      "t0": 0.0,
+      "t1": 17.86,
+      "ts0": "00:00",
+      "ts1": "00:18",
+      "file": "C:\\Users\\cronu\\Documents\\Workspace\\vidsum_out\\Fable_5.2_渲了片油彩极光，提着灯就能走进去_整片夜空都_7706862109681847552\\audio\\audio.mp3",
+      "bytes": 142476
+    }
+  ],
+  "transcript": null,
+  "elapsed_sec": 22.2
+}

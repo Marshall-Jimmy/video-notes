@@ -1,7 +1,7 @@
 # AGENTS.md · 交接说明
 
 > 给下一个接手这个仓库的 AI 助手（或未来的我自己）。读完这一页就能继续加第 06 期，不需要重新摸索。
-> 最后更新：2026-11-28
+> 最后更新：2026-11-29
 
 ## 一句话上手
 
@@ -15,7 +15,7 @@
 
 ## 当前状态
 
-已整理 10 期（清单见 `README.md`）。选题目前集中在三块：Godot / 像素美术的具体做法（火焰特效、雪天效果、页面框架、像素抖色、像素三渲二），AI 美术的方法论（立项三个入口、风格三层、AI 场景优化、半成品抢救），以及音乐/体验拆解（小丑牌的 7/4）。每期目录里有：
+已整理 11 期（清单见 `README.md`）。选题目前集中在四块：Godot / 像素美术的具体做法（火焰特效、雪天效果、页面框架、像素抖色、像素三渲二），视觉参考（Fable 5.2 的油彩极光，唯一带原片的一期），AI 美术的方法论（立项三个入口、风格三层、AI 场景优化、半成品抢救），以及音乐/体验拆解（小丑牌的 7/4）。每期目录里有：
 
 ```
 <标题>_<作品ID>/
@@ -26,7 +26,7 @@
 ├── frames/k01_00m01s.jpg …   关键帧，文件名带时间点
 ├── manifest.json     元信息索引（作者/时长/每帧时间点/音频路径）
 ├── meta.json         原始元信息
-├── source.mp4        原视频 —— 已 gitignore
+├── source.mp4        原视频 —— 默认 gitignore（11 期是唯一例外，见「提交约定」）
 └── audio/audio.mp3   16k 单声道音轨 —— 已 gitignore
 ```
 
@@ -140,6 +140,8 @@ python ~/.workbuddy/skills/video-summarize/scripts/vidsum.py frames "<目录>" -
 | 文件名 | 目录名里的 `？`、`《》` 是**全角/合法字符**，不要"修正"成半角，改了链接就断。但 `#` 和 `%` 必须去掉——`#` 在 URL 里是片段分隔符、`%` 是转义起始，带它们的目录点不开（脚本的 `slugify` 已经会剥掉） |
 | 关键帧文件名带 `s` | 是 `k08_00m52s.jpg`（分钟m秒s），写 `summary.md` 的引用时少一个 `s` 就静默缺图，render 会内联成"缺图"占位。写完先跑 `grep -o '](frames/[^)]*)' summary.md` 与 `ls frames/` 对一遍 |
 | 无口播片子的转写 | 返回空 ≠ 工具坏了。先用已知有口播的音轨验证工具，再判定本片无口播，改写成「屏幕文字脚本」（见上方第 2 步） |
+| Playwright 播 H.264 | 默认 `chromium` 内核播不了 H.264，`video.error.code = 4`（MEDIA_ERR_SRC_NOT_SUPPORTED），会误判成「视频坏了」。验证视频必须 `p.chromium.launch(channel="msedge")` |
+| report.html 里的视频 | `md2html.py` 对 `![说明](x.mp4)` 生成 `<figure class="video"><video controls>`，**不 base64 内联**。所以原片必须真的躺在目录里（本地相对路径 / 仓库里同一个文件），否则页面上是空播放器 |
 
 ## 环境依赖
 
@@ -150,7 +152,10 @@ python ~/.workbuddy/skills/video-summarize/scripts/vidsum.py frames "<目录>" -
 
 ## 提交约定
 
-- `.gitignore` 排除 `source.mp4`、`audio/`、`.cand/`、`*.part`。**这个仓库要保持 20MB 量级**，别把原视频提交进去
+- `.gitignore` 排除 `source.mp4`、`audio/`、`.cand/`、`*.part`。**这个仓库要保持几十 MB 量级**，别把原视频都提交进去
+- **例外流程（11 期用过一次）**：确属「没口播、没步骤、动态本身就是内容」的短片子（<20s、<15MB），可以只给这一期开例外——
+  `git add -f "<目录>/source.mp4"`，**不要改 `.gitignore`**（保持其它期默认排除），并在 `README.md`「关于本仓库」里
+  写清来源、用途、作者要求即可删除。撤回就是删文件后重推一次。
 - commit message 用 `feat: 新增《标题》摘要` / `fix: 修正 xx 图注` / `docs: 更新 README 清单`
 - 一期的素材和文档**一次提交**，方便回溯
 
