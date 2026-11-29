@@ -142,6 +142,10 @@ python ~/.workbuddy/skills/video-summarize/scripts/vidsum.py frames "<目录>" -
 | 无口播片子的转写 | 返回空 ≠ 工具坏了。先用已知有口播的音轨验证工具，再判定本片无口播，改写成「屏幕文字脚本」（见上方第 2 步） |
 | Playwright 播 H.264 | 默认 `chromium` 内核播不了 H.264，`video.error.code = 4`（MEDIA_ERR_SRC_NOT_SUPPORTED），会误判成「视频坏了」。验证视频必须 `p.chromium.launch(channel="msedge")` |
 | report.html 里的视频 | `md2html.py` 对 `![说明](x.mp4)` 生成 `<figure class="video"><video controls>`，**不 base64 内联**。所以原片必须真的躺在目录里（本地相对路径 / 仓库里同一个文件），否则页面上是空播放器 |
+| 用 Playwright 验证**线上** Pages | 两个坑叠在一起：① 环境里有 `HTTPS_PROXY=127.0.0.1:2939`，浏览器走它会 `goto` 超时；
+  ② 本机到 `*.github.io`（Fastly）吞吐只有 ~20KB/s，2.4MB 的 report.html + 10MB 视频要 **140 秒**才加载完，
+  `wait_for_load_state("load")` 必然超时。做法：`launch(..., args=["--no-proxy-server"], env={去掉 *_proxy})`，
+  `goto(wait_until="commit")`，再轮询 `readyState` / `document.images` 直到就绪，别指望一次 goto 就拿到成品页 |
 
 ## 环境依赖
 
@@ -199,3 +203,5 @@ git fetch origin && git reset --hard origin/main
   （03 期原来叫 `今天继续驯服AI_#Godot_...`，已经改名；skill 的 `slugify` 现在会自动剥掉这两个字符）
 - 全角 `？`、`《》`、`：` 是安全的，会被自动 URL 编码
 - Pages 不渲染 `.md`，所以对外看排版走 `report.html` / `index.html`
+- **Pages 支持 mp4 的 Range 请求**（`Range: bytes=0-1023` 返回 `206` + `Content-Range`），所以在线视频能拖动进度条；
+  11 期的 `source.mp4` 就是这么播的。但本机到 github.io 很慢（~20KB/s），首帧要等十几秒，别当成播放器坏了
