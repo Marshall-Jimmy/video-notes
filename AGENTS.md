@@ -15,7 +15,7 @@
 
 ## 当前状态
 
-已整理 12 期（清单见 `README.md`）。选题目前分五类：技术实现（火焰特效、雪天效果、页面框架、像素抖色、像素三渲二）、视觉参考（Fable 5.2 的油彩极光，唯一带原片的一期）、方法论与 AI 协作（立项三个入口、风格三层、AI 场景优化、半成品抢救）、音乐与体验拆解（小丑牌的 7/4）、世界观盘点（八种朋克）。每期目录里有：
+已整理 24 期（清单见 `README.md`）。选题分六类：**技术实现**（火焰特效、雪天效果、页面框架、像素抖色、像素三渲二）、**视觉参考**（Fable 5.2 的油彩极光，唯一带原片的一期）、**方法论与 AI 协作**（立项三个入口、风格三层、AI 场景优化、半成品抢救）、**音乐与体验拆解**（小丑牌的 7/4）、**世界观盘点**（八种朋克）、**审美积累**（13~24 期，TJ Design Studio 一个账号 12 条，每条 8~10 张艺术风格卡片，全部无口播，见下方「整账号批处理」）。每期目录里有：
 
 ```
 <标题>_<作品ID>/
@@ -30,6 +30,20 @@
 ├── source.mp4        原视频 —— 默认 gitignore（11 期是唯一例外，见「提交约定」）
 └── audio/audio.mp3   16k 单声道音轨 —— 已 gitignore
 ```
+
+## 整账号批处理（13~24 期就是这么来的）
+
+抖音的「查看TA的更多作品」链接是**个人主页**，不是单条视频，`vidsum.py prepare` 解析不了。流程是：
+
+1. 有头浏览器打开 `https://www.douyin.com/user/<sec_uid>`，拦 `aweme/v1/web/aweme/post/` 接口，
+   滚到底把 `aweme_list` 全拿到（含 `video.play_addr`、`stats`、`desc`）；
+2. 直接用 `play_addr` 下载（带 `Referer: https://www.douyin.com/`），**不必逐条再开浏览器**；
+3. 抽帧、导音轨、写 manifest 复用 `keyframes.py` + `vidsum.split_audio`（别自己另写一套）；
+4. **这类「卡片轮播」视频不要用通用的镜头去重**：它是固定节拍切卡，一条 15 秒正好 8 张、30 秒 10 张。
+   用 `ffmpeg -vf "select='gt(scene,0.22)',showinfo"` 拿切点，**每个区间的中点抽一帧**，一卡一帧最准；
+5. 一条视频的正文往往就在**发布文案（desc）里全量存在**，逐字核对卡片文字后可以直接引用，不必逐张 OCR。
+
+> 铁律：先数切点再决定抽几帧。13~24 期第一版按通用算法只抽到 5~6 帧，漏掉一半卡片，返工过一次。
 
 ## 新增一期的完整流程
 
@@ -145,6 +159,8 @@ python ~/.workbuddy/skills/video-summarize/scripts/vidsum.py frames "<目录>" -
 | 关键帧文件名带 `s` | 是 `k08_00m52s.jpg`（分钟m秒s），写 `summary.md` 的引用时少一个 `s` 就静默缺图，render 会内联成"缺图"占位。写完先跑 `grep -o '](frames/[^)]*)' summary.md` 与 `ls frames/` 对一遍 |
 | 首页封面选帧 | 标题卡和纯黑帧当封面很难看（这轮试了三张才定）。优先选画面里有主体的帧：能不能一眼看出「这条在讲什么」。缩图用 `cover.jpg` 640px 宽 / quality 82，每张 20~60KB，12 张合计不到 600KB |
 | `[hidden]` 被 `display:flex` 覆盖 | 卡片写了 `display:flex` 后，`hidden` 属性失效（UA 的 `[hidden]{display:none}` 权重不够）。筛选功能必须补 `.card[hidden]{display:none !important}` |
+| 抖音「查看TA的更多作品」链接 | 是**个人主页**（`share/user/...`），`prepare` 必然失败。走「整账号批处理」那节的三步 |
+| 竖屏卡片的封面 | 首页卡片是 16:9，竖屏 1080×1440 直接塞进去会被 `object-fit:cover` 从中间裁掉标题。生成 `cover.jpg` 时就按 16:9 裁（y 从 25% 起，宽 640），别丢给 CSS |
 | 无口播片子的转写 | 返回空 ≠ 工具坏了。先用已知有口播的音轨验证工具，再判定本片无口播，改写成「屏幕文字脚本」（见上方第 2 步） |
 | Playwright 播 H.264 | 默认 `chromium` 内核播不了 H.264，`video.error.code = 4`（MEDIA_ERR_SRC_NOT_SUPPORTED），会误判成「视频坏了」。验证视频必须 `p.chromium.launch(channel="msedge")` |
 | report.html 里的视频 | `md2html.py` 对 `![说明](x.mp4)` 生成 `<figure class="video"><video controls>`，**不 base64 内联**。所以原片必须真的躺在目录里（本地相对路径 / 仓库里同一个文件），否则页面上是空播放器 |

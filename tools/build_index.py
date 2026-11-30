@@ -22,6 +22,7 @@ CATS = [
     ("visual", "视觉参考"),
     ("music", "音乐与体验拆解"),
     ("world", "世界观盘点"),
+    ("shangmei", "审美积累"),
 ]
 
 DATA = [
@@ -85,6 +86,66 @@ DATA = [
          one="赛博 / 蒸汽 / 废土 / 生物 / 柴油 / 原子 / 发条 / 阳光，八种都是「一个历史时代 + 一项被推到极致的技术 + 一个治不好的矛盾」。",
          dir="盘点八种朋克世界观_盘点八种朋克世界观_盘点_科普_朋克世界观_7713549614804258074",
          kind="口播稿"),
+    dict(num="13", cat="shangmei", title="西方美术史八段",
+         author="TJ Design Studio", dur="00:16",
+         one="Ep01 · 从古希腊到后印象派八站一条线：文艺复兴解决空间，巴洛克解决情绪，印象派解决光。",
+         dir="你认识多少种艺术风格？_古希腊艺术：追求理想化的人体比例与和谐秩_7699320859358388389",
+         kind="画面时间轴"),
+    dict(num="14", cat="shangmei", title="从分离派到波普",
+         author="TJ Design Studio", dur="00:16",
+         one="Ep02 · 现代艺术的八次造反：先交出颜色，再交出形体，最后连「作者」也交出去。",
+         dir="你认识多少种艺术风格？_维也纳分离派_7699742270782275237",
+         kind="画面时间轴"),
+    dict(num="15", cat="shangmei", title="前卫到当代的八个转向",
+         author="TJ Design Studio", dur="00:16",
+         one="Ep03 · 从《黑方块》到街头与大地，八站都在回答：艺术还能不能只在画框里。",
+         dir="你认识多少种艺术风格？_俄罗斯先锋艺术：20世纪初俄国前卫实验，_7700152936567706618",
+         kind="画面时间轴"),
+    dict(num="16", cat="shangmei", title="中国艺术的八个入口",
+         author="TJ Design Studio", dur="00:16",
+         one="Ep04 · 青铜、敦煌、山水、瓷器、书法、戏曲、园林、年画，三组线：礼与信仰、文人与笔墨、生活与器物。",
+         dir="你认识多少种艺术风格？_早期青铜艺术：中国青铜时代大致对应夏商周_7700590118519890875",
+         kind="画面时间轴"),
+    dict(num="17", cat="shangmei", title="建筑史八站",
+         author="TJ Design Studio", dur="00:16",
+         one="Ep05 · 三次结构革命：石头堆叠、拱与穹顶、骨架与填充；装饰始终在替结构讲话。",
+         dir="你认识多少种艺术风格？_古埃及建筑：以金字塔、神庙为代表，追求永_7701274076630879514",
+         kind="画面时间轴"),
+    dict(num="18", cat="shangmei", title="近现代建筑八种",
+         author="TJ Design Studio", dur="00:16",
+         one="Ep06 · 一部「装饰退场史」：新艺术把装饰做成曲线，包豪斯说不要，粗野主义连表皮都不要。",
+         dir="你认识这些建筑风格吗？_新艺术运动建筑：19世纪末源于比利时，摒_7701649407029446073",
+         kind="画面时间轴"),
+    dict(num="19", cat="shangmei", title="十位画家如何画孤独",
+         author="TJ Design Studio", dur="00:30",
+         one="Ep07 · 抹掉脸、掏空空间、用结构隔开、用颜色压住，孤独不是一种情绪而是十种构图。",
+         dir="这些艺术家如何描绘孤独？_01._阿梅代奥·莫迪里阿尼_Amed_7702020823481894009",
+         kind="画面时间轴"),
+    dict(num="20", cat="shangmei", title="十位画家如何画生命",
+         author="TJ Design Studio", dur="00:30",
+         one="Ep08 · 故事、笔触、颜色、身体：十位画家给出十种证明「活着」的方式。",
+         dir="艺术家如何描绘生命？_沃特豪斯：英国维多利亚时代画家，早期以古典_7702410647816597139",
+         kind="画面时间轴"),
+    dict(num="21", cat="shangmei", title="数字怀旧八种",
+         author="TJ Design Studio", dur="00:16",
+         one="Ep09 · Y2K 到 Web 1.0，八种都是「把技术限制当风格」：面数不够就低多边形，色彩不够就像素。",
+         dir="这些艺术风格你认识吗？_01._千禧年未来主义｜Y2K_美学_7705355135936957731",
+         kind="画面时间轴"),
+    dict(num="22", cat="shangmei", title="核类美学八种",
+         author="TJ Design Studio", dur="00:16",
+         one="Ep10 · 日常场景加一处不对劲：后室是办公室，池核是泳池，荒原核是城市——核类卖的不是美，是不安。",
+         dir="这些艺术风格你都认识吗_核类美学_·_Core_Aestheti_7708005846505391013",
+         kind="画面时间轴"),
+    dict(num="23", cat="shangmei", title="朋克八种",
+         author="TJ Design Studio", dur="00:16",
+         one="Ep11 · 公式都一样：一个年代 + 一项推到极致的技术 + 一个治不好的矛盾；区分靠动力源、材质与政治底色。",
+         dir="这些艺术风格你都认识吗_1._原子朋克_—_Atompunk_7708405234318246778",
+         kind="画面时间轴"),
+    dict(num="24", cat="shangmei", title="幻想视觉美学八种",
+         author="TJ Design Studio", dur="00:16",
+         one="Ep13 · 巨物 + 渺小的人 + 消失点；巨构是「人类真了不起」，巨物恐惧是「人类真不算什么」。",
+         dir="这些艺术风格你认识吗_1._Dark_Art_Deco｜暗黑装饰_7710471301564020721",
+         kind="画面时间轴"),
 ]
 
 TPL = """<!DOCTYPE html>
@@ -108,7 +169,7 @@ TPL = """<!DOCTYPE html>
   --shadow-lg:0 3px 8px rgba(20,20,26,.07),0 26px 60px rgba(20,20,26,.14);
   --glow-1:rgba(91,84,240,.13); --glow-2:rgba(14,165,233,.11); --glow-3:rgba(236,72,153,.07);
   --radius:20px;
-  --c-tech:#2563eb; --c-method:#7c3aed; --c-visual:#0d9488; --c-music:#b45309; --c-world:#be123c;
+  --c-tech:#2563eb; --c-method:#7c3aed; --c-visual:#0d9488; --c-music:#b45309; --c-world:#be123c; --c-shangmei:#15803d;
 }
 html[data-theme="dark"]{
   --bg:#08080a; --surface:#121216; --surface-2:#17171d;
@@ -119,7 +180,7 @@ html[data-theme="dark"]{
   --shadow:0 2px 6px rgba(0,0,0,.5),0 14px 34px rgba(0,0,0,.45);
   --shadow-lg:0 4px 12px rgba(0,0,0,.55),0 30px 70px rgba(0,0,0,.6);
   --glow-1:rgba(91,84,240,.26); --glow-2:rgba(14,165,233,.18); --glow-3:rgba(236,72,153,.12);
-  --c-tech:#60a5fa; --c-method:#a78bfa; --c-visual:#2dd4bf; --c-music:#fbbf24; --c-world:#fb7185;
+  --c-tech:#60a5fa; --c-method:#a78bfa; --c-visual:#2dd4bf; --c-music:#fbbf24; --c-world:#fb7185; --c-shangmei:#4ade80;
 }
 @media (prefers-color-scheme: dark){
   html[data-theme="auto"]{
@@ -131,7 +192,7 @@ html[data-theme="dark"]{
     --shadow:0 2px 6px rgba(0,0,0,.5),0 14px 34px rgba(0,0,0,.45);
     --shadow-lg:0 4px 12px rgba(0,0,0,.55),0 30px 70px rgba(0,0,0,.6);
     --glow-1:rgba(91,84,240,.26); --glow-2:rgba(14,165,233,.18); --glow-3:rgba(236,72,153,.12);
-    --c-tech:#60a5fa; --c-method:#a78bfa; --c-visual:#2dd4bf; --c-music:#fbbf24; --c-world:#fb7185;
+    --c-tech:#60a5fa; --c-method:#a78bfa; --c-visual:#2dd4bf; --c-music:#fbbf24; --c-world:#fb7185; --c-shangmei:#4ade80;
   }
 }
 *{box-sizing:border-box}
@@ -255,6 +316,7 @@ h1 em{font-style:normal;background:linear-gradient(102deg,var(--accent) 8%,var(-
 .card[data-cat="visual"]{--cat:var(--c-visual)}
 .card[data-cat="music"]{--cat:var(--c-music)}
 .card[data-cat="world"]{--cat:var(--c-world)}
+.card[data-cat="shangmei"]{--cat:var(--c-shangmei)}
 .card h3{margin:0;font-size:16.5px;line-height:1.42;letter-spacing:-.012em;font-weight:660}
 .card h3 a{color:inherit;transition:color .18s}
 .card:hover h3 a{color:var(--accent)}
