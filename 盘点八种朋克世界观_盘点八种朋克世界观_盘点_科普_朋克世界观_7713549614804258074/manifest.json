@@ -1,0 +1,108 @@
+{
+  "url": "https://www.douyin.com/video/7713549614804258074",
+  "platform": "douyin",
+  "kind": "video",
+  "title": "盘点八种朋克世界观 盘点八种朋克世界观 #盘点 #科普 #朋克世界观",
+  "author": "圆头图鉴",
+  "description": "盘点八种朋克世界观 盘点八种朋克世界观 #盘点 #科普 #朋克世界观",
+  "music": "@圆头图鉴创作的原声",
+  "stats": {
+    "digg_count": 46018,
+    "comment_count": 1157,
+    "share_count": 6544,
+    "collect_count": 16283
+  },
+  "duration": 225.11,
+  "duration_h": "03:45",
+  "size": "1920x1080",
+  "video": "C:\\Users\\cronu\\Documents\\Workspace\\vidsum_out\\盘点八种朋克世界观_盘点八种朋克世界观_盘点_科普_朋克世界观_7713549614804258074\\source.mp4",
+  "workdir": "C:\\Users\\cronu\\Documents\\Workspace\\vidsum_out\\盘点八种朋克世界观_盘点八种朋克世界观_盘点_科普_朋克世界观_7713549614804258074",
+  "frames": [
+    {
+      "idx": 1,
+      "t": 0.0,
+      "ts": "00:00",
+      "file": "C:\\Users\\cronu\\Documents\\Workspace\\vidsum_out\\盘点八种朋克世界观_盘点八种朋克世界观_盘点_科普_朋克世界观_7713549614804258074\\frames\\k01_00m00s.jpg"
+    },
+    {
+      "idx": 2,
+      "t": 45.0,
+      "ts": "00:45",
+      "file": "C:\\Users\\cronu\\Documents\\Workspace\\vidsum_out\\盘点八种朋克世界观_盘点八种朋克世界观_盘点_科普_朋克世界观_7713549614804258074\\frames\\k02_00m45s.jpg"
+    },
+    {
+      "idx": 3,
+      "t": 97.0,
+      "ts": "01:37",
+      "file": "C:\\Users\\cronu\\Documents\\Workspace\\vidsum_out\\盘点八种朋克世界观_盘点八种朋克世界观_盘点_科普_朋克世界观_7713549614804258074\\frames\\k03_01m37s.jpg"
+    },
+    {
+      "idx": 4,
+      "t": 129.0,
+      "ts": "02:09",
+      "file": "C:\\Users\\cronu\\Documents\\Workspace\\vidsum_out\\盘点八种朋克世界观_盘点八种朋克世界观_盘点_科普_朋克世界观_7713549614804258074\\frames\\k04_02m09s.jpg"
+    },
+    {
+      "idx": 5,
+      "t": 146.0,
+      "ts": "02:26",
+      "file": "C:\\Users\\cronu\\Documents\\Workspace\\vidsum_out\\盘点八种朋克世界观_盘点八种朋克世界观_盘点_科普_朋克世界观_7713549614804258074\\frames\\k05_02m26s.jpg"
+    },
+    {
+      "idx": 6,
+      "t": 154.0,
+      "ts": "02:34",
+      "file": "C:\\Users\\cronu\\Documents\\Workspace\\vidsum_out\\盘点八种朋克世界观_盘点八种朋克世界观_盘点_科普_朋克世界观_7713549614804258074\\frames\\k06_02m34s.jpg"
+    },
+    {
+      "idx": 7,
+      "t": 168.0,
+      "ts": "02:48",
+      "file": "C:\\Users\\cronu\\Documents\\Workspace\\vidsum_out\\盘点八种朋克世界观_盘点八种朋克世界观_盘点_科普_朋克世界观_7713549614804258074\\frames\\k07_02m48s.jpg"
+    },
+    {
+      "idx": 8,
+      "t": 179.0,
+      "ts": "02:59",
+      "file": "C:\\Users\\cronu\\Documents\\Workspace\\vidsum_out\\盘点八种朋克世界观_盘点八种朋克世界观_盘点_科普_朋克世界观_7713549614804258074\\frames\\k08_02m59s.jpg"
+    },
+    {
+      "idx": 9,
+      "t": 183.0,
+      "ts": "03:03",
+      "file": "C:\\Users\\cronu\\Documents\\Workspace\\vidsum_out\\盘点八种朋克世界观_盘点八种朋克世界观_盘点_科普_朋克世界观_7713549614804258074\\frames\\k09_03m03s.jpg"
+    },
+    {
+      "idx": 10,
+      "t": 203.0,
+      "ts": "03:23",
+      "file": "C:\\Users\\cronu\\Documents\\Workspace\\vidsum_out\\盘点八种朋克世界观_盘点八种朋克世界观_盘点_科普_朋克世界观_7713549614804258074\\frames\\k10_03m23s.jpg"
+    },
+    {
+      "idx": 11,
+      "t": 218.0,
+      "ts": "03:38",
+      "file": "C:\\Users\\cronu\\Documents\\Workspace\\vidsum_out\\盘点八种朋克世界观_盘点八种朋克世界观_盘点_科普_朋克世界观_7713549614804258074\\frames\\k11_03m38s.jpg"
+    },
+    {
+      "idx": 12,
+      "t": 225.0,
+      "ts": "03:45",
+      "file": "C:\\Users\\cronu\\Documents\\Workspace\\vidsum_out\\盘点八种朋克世界观_盘点八种朋克世界观_盘点_科普_朋克世界观_7713549614804258074\\frames\\k12_03m45s.jpg"
+    }
+  ],
+  "contact_sheet": "C:\\Users\\cronu\\Documents\\Workspace\\vidsum_out\\盘点八种朋克世界观_盘点八种朋克世界观_盘点_科普_朋克世界观_7713549614804258074\\contact_sheet.jpg",
+  "audio_chunks": [
+    {
+      "idx": 1,
+      "t0": 0.0,
+      "t1": 225.11,
+      "ts0": "00:00",
+      "ts1": "03:45",
+      "file": "C:\\Users\\cronu\\Documents\\Workspace\\vidsum_out\\盘点八种朋克世界观_盘点八种朋克世界观_盘点_科普_朋克世界观_7713549614804258074\\audio\\audio.mp3",
+      "bytes": 1800492
+    }
+  ],
+  "transcript": null,
+  "elapsed_sec": 22.4
+}

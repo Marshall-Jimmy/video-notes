@@ -1,11 +1,11 @@
 # AGENTS.md · 交接说明
 
 > 给下一个接手这个仓库的 AI 助手（或未来的我自己）。读完这一页就能继续加第 06 期，不需要重新摸索。
-> 最后更新：2026-11-29
+> 最后更新：2026-11-30
 
 ## 一句话上手
 
-新视频链接来了 → `vidsum.py prepare` → AudioTranscribe 转写 → ViewImage 看帧 → 写 `summary.md` → `vidsum.py render` → 更新 README 清单 → `python tools/gh_push.py`。
+新视频链接来了 → `vidsum.py prepare` → AudioTranscribe 转写 → ViewImage 看帧 → 写 `summary.md` → `vidsum.py render` → 缩一张 `cover.jpg` → 改 `tools/build_index.py` 跑出首页 → 更新 README → `python tools/gh_push.py`。
 
 ## 这是什么
 
@@ -15,7 +15,7 @@
 
 ## 当前状态
 
-已整理 11 期（清单见 `README.md`）。选题目前集中在四块：Godot / 像素美术的具体做法（火焰特效、雪天效果、页面框架、像素抖色、像素三渲二），视觉参考（Fable 5.2 的油彩极光，唯一带原片的一期），AI 美术的方法论（立项三个入口、风格三层、AI 场景优化、半成品抢救），以及音乐/体验拆解（小丑牌的 7/4）。每期目录里有：
+已整理 12 期（清单见 `README.md`）。选题目前分五类：技术实现（火焰特效、雪天效果、页面框架、像素抖色、像素三渲二）、视觉参考（Fable 5.2 的油彩极光，唯一带原片的一期）、方法论与 AI 协作（立项三个入口、风格三层、AI 场景优化、半成品抢救）、音乐与体验拆解（小丑牌的 7/4）、世界观盘点（八种朋克）。每期目录里有：
 
 ```
 <标题>_<作品ID>/
@@ -23,6 +23,7 @@
 ├── summary.md        摘要（结构见下方"写作规范"）
 ├── transcript.md     带时间点的完整口播稿
 ├── contact_sheet.jpg 关键帧拼图
+├── cover.jpg         首页卡片缩略图（640px 宽，从某一帧缩出来）
 ├── frames/k01_00m01s.jpg …   关键帧，文件名带时间点
 ├── manifest.json     元信息索引（作者/时长/每帧时间点/音频路径）
 ├── meta.json         原始元信息
@@ -116,8 +117,11 @@ python ~/.workbuddy/skills/video-summarize/scripts/vidsum.py render "<目录>"
 
 生成 `report.html`（图片 base64 内联，单文件可分享）。然后：
 
-1. 更新 `README.md` 的清单表格（按"技术实现 / 方法论与 AI 协作"归类，并补上 report.html 的链接）
-2. 提交（commit 规范见下）
+1. **做封面**：挑一帧有内容的画面（**别用标题卡、别用纯黑/纯白帧**），缩到 640px 宽存成 `<目录>/cover.jpg`
+2. 更新 `README.md` 清单表格（归到五个分类之一，补上 report.html 链接）
+3. **首页不用手改**：在 `tools/build_index.py` 的 `DATA` 里加一条（num / cat / title / author / dur / one / dir / kind），
+   跑 `python tools/build_index.py` 重新生成 `index.html`。跑完它会报缺文件
+4. 提交（commit 规范见下）
 
 ### 6. 重抽关键帧（不重新下载）
 
@@ -139,6 +143,8 @@ python ~/.workbuddy/skills/video-summarize/scripts/vidsum.py frames "<目录>" -
 | 装依赖 | 这台机器 pypi 直连超时、清华镜像 403。用**阿里云镜像** `-i https://mirrors.aliyun.com/pypi/simple`；ffmpeg 从 **npmmirror** 拉（`@ffmpeg-installer/win32-x64`，22MB/4s） |
 | 文件名 | 目录名里的 `？`、`《》` 是**全角/合法字符**，不要"修正"成半角，改了链接就断。但 `#` 和 `%` 必须去掉——`#` 在 URL 里是片段分隔符、`%` 是转义起始，带它们的目录点不开（脚本的 `slugify` 已经会剥掉） |
 | 关键帧文件名带 `s` | 是 `k08_00m52s.jpg`（分钟m秒s），写 `summary.md` 的引用时少一个 `s` 就静默缺图，render 会内联成"缺图"占位。写完先跑 `grep -o '](frames/[^)]*)' summary.md` 与 `ls frames/` 对一遍 |
+| 首页封面选帧 | 标题卡和纯黑帧当封面很难看（这轮试了三张才定）。优先选画面里有主体的帧：能不能一眼看出「这条在讲什么」。缩图用 `cover.jpg` 640px 宽 / quality 82，每张 20~60KB，12 张合计不到 600KB |
+| `[hidden]` 被 `display:flex` 覆盖 | 卡片写了 `display:flex` 后，`hidden` 属性失效（UA 的 `[hidden]{display:none}` 权重不够）。筛选功能必须补 `.card[hidden]{display:none !important}` |
 | 无口播片子的转写 | 返回空 ≠ 工具坏了。先用已知有口播的音轨验证工具，再判定本片无口播，改写成「屏幕文字脚本」（见上方第 2 步） |
 | Playwright 播 H.264 | 默认 `chromium` 内核播不了 H.264，`video.error.code = 4`（MEDIA_ERR_SRC_NOT_SUPPORTED），会误判成「视频坏了」。验证视频必须 `p.chromium.launch(channel="msedge")` |
 | report.html 里的视频 | `md2html.py` 对 `![说明](x.mp4)` 生成 `<figure class="video"><video controls>`，**不 base64 内联**。所以原片必须真的躺在目录里（本地相对路径 / 仓库里同一个文件），否则页面上是空播放器 |

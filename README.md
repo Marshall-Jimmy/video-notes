@@ -20,6 +20,7 @@
 | `contact_sheet.jpg` | 关键帧拼图，一眼看完全片 |
 | `frames/` | 关键帧原图，文件名带时间点（如 `k04_01m21s.jpg`） |
 | `manifest.json` | 元信息索引：作者、时长、点赞收藏、每帧时间点、音频路径 |
+| `cover.jpg` | 首页卡片缩略图（640px 宽，从某一帧缩出来） |
 | `source.mp4` | 原视频。**默认不入库**（见下），只有第 11 期带了一个，网页里能直接播 |
 
 > `source.mp4`（原视频）和 `audio/`（音轨）默认**不入库**——十几条加起来 145MB，随时能用 `vidsum prepare` 重新抓。
@@ -60,6 +61,12 @@
 | 10 | [为什么小丑牌的音乐停不下来](为什么小丑牌的音乐停不下来_音乐_科普_小丑牌_vibecodi_7702320718889856107/summary.md) | Casoline | 01:16 | 主题曲是 7/4、分成 2+3+2，比两小节 4/4 **少一拍**，所以每圈都在你以为要落地时被推进下一圈 |
 
 
+### 世界观盘点
+
+| # | 视频 | 作者 | 时长 | 一句话 |
+|---|---|---|---|---|
+| 12 | [盘点八种朋克世界观](盘点八种朋克世界观_盘点八种朋克世界观_盘点_科普_朋克世界观_7713549614804258074/summary.md) | 圆头图鉴 | 03:45 | 八种都是同一个公式：一个历史时代 + 一项被推到极致的技术 + 一个治不好的矛盾；附八种对照表和代表作清单 |
+
 报告页（**在线看**，图片已内联，手机也能开）：
 
 **<https://marshall-jimmy.github.io/video-notes/>**
@@ -75,6 +82,7 @@
 - [09 · 像素三渲二](https://marshall-jimmy.github.io/video-notes/在Godot中实现“死亡细胞”风格的像素三渲二_插件地址：_gi_7629651285154762019/report.html)
 - [10 · 小丑牌的音乐](https://marshall-jimmy.github.io/video-notes/为什么小丑牌的音乐停不下来_音乐_科普_小丑牌_vibecodi_7702320718889856107/report.html)
 - [11 · 油彩极光（含原片）](https://marshall-jimmy.github.io/video-notes/Fable_5.2_渲了片油彩极光，提着灯就能走进去_整片夜空都_7706862109681847552/report.html)
+- [12 · 八种朋克世界观](https://marshall-jimmy.github.io/video-notes/盘点八种朋克世界观_盘点八种朋克世界观_盘点_科普_朋克世界观_7713549614804258074/report.html)
 
 > GitHub 的仓库文件页不会渲染 HTML，所以报告走 GitHub Pages 发布；`summary.md` 在仓库里点开就是排好版的。
 
@@ -90,7 +98,14 @@ python ~/.workbuddy/skills/video-summarize/scripts/vidsum.py prepare "<视频链
 # 3. 用 ViewImage 逐张看 <目录>/frames/*.jpg，照着写 <目录>/summary.md
 # 4. 渲染单文件网页
 python ~/.workbuddy/skills/video-summarize/scripts/vidsum.py render "<目录>"
+
+# 5. 生成首页封面（把某一帧缩到 640px 宽，存成 <目录>/cover.jpg）
+# 6. 在 tools/build_index.py 的 DATA 里加一条，重新生成首页
+python tools/build_index.py
 ```
+
+首页 `index.html` 是**生成的**，别手改——它带封面、分类筛选、关键词搜索和明暗主题，
+都是 `tools/build_index.py` 里那张数据表和模板产出的。
 
 给下一个 AI 助手看的完整交接说明在 **[AGENTS.md](AGENTS.md)**，里面记了目录约定、写作规范，以及踩过的坑（抖音必须开有头浏览器、抽帧不能用 `fps` 滤镜等）。
 
