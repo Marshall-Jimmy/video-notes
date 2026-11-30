@@ -1,0 +1,95 @@
+{
+  "url": "https://www.douyin.com/video/7669549214266936617",
+  "platform": "抖音",
+  "kind": "video",
+  "title": "vibecoding大赏|三个月后对AI做帧动画的总结 #vibecoding大赏  #ai新星计划  #AI做游戏 #动作游戏  @抖音科技",
+  "author": "像素小宝",
+  "description": "vibecoding大赏|三个月后对AI做帧动画的总结 #vibecoding大赏  #ai新星计划  #AI做游戏 #动作游戏  @抖音科技",
+  "music": "@像素小宝创作的原声",
+  "stats": {
+    "digg": 11796,
+    "collect": 7750,
+    "comment": 338,
+    "share": 1642
+  },
+  "duration": 390.03,
+  "duration_h": "06:30",
+  "size": "1920x1080",
+  "video": "C:\\Users\\cronu\\Documents\\Workspace\\vidsum_out\\vibecoding大赏_三个月后对AI做帧动画的总结_vibe_7669549214266936617\\source.mp4",
+  "workdir": "C:\\Users\\cronu\\Documents\\Workspace\\vidsum_out\\vibecoding大赏_三个月后对AI做帧动画的总结_vibe_7669549214266936617",
+  "frames": [
+    {
+      "idx": 1,
+      "t": 0.0,
+      "ts": "00:00",
+      "file": "C:\\Users\\cronu\\Documents\\Workspace\\vidsum_out\\vibecoding大赏_三个月后对AI做帧动画的总结_vibe_7669549214266936617\\frames\\k01_00m00s.jpg"
+    },
+    {
+      "idx": 2,
+      "t": 154.0,
+      "ts": "02:34",
+      "file": "C:\\Users\\cronu\\Documents\\Workspace\\vidsum_out\\vibecoding大赏_三个月后对AI做帧动画的总结_vibe_7669549214266936617\\frames\\k02_02m34s.jpg"
+    },
+    {
+      "idx": 3,
+      "t": 230.0,
+      "ts": "03:50",
+      "file": "C:\\Users\\cronu\\Documents\\Workspace\\vidsum_out\\vibecoding大赏_三个月后对AI做帧动画的总结_vibe_7669549214266936617\\frames\\k03_03m50s.jpg"
+    },
+    {
+      "idx": 4,
+      "t": 232.0,
+      "ts": "03:52",
+      "file": "C:\\Users\\cronu\\Documents\\Workspace\\vidsum_out\\vibecoding大赏_三个月后对AI做帧动画的总结_vibe_7669549214266936617\\frames\\k04_03m52s.jpg"
+    },
+    {
+      "idx": 5,
+      "t": 240.0,
+      "ts": "04:00",
+      "file": "C:\\Users\\cronu\\Documents\\Workspace\\vidsum_out\\vibecoding大赏_三个月后对AI做帧动画的总结_vibe_7669549214266936617\\frames\\k05_04m00s.jpg"
+    },
+    {
+      "idx": 6,
+      "t": 245.0,
+      "ts": "04:05",
+      "file": "C:\\Users\\cronu\\Documents\\Workspace\\vidsum_out\\vibecoding大赏_三个月后对AI做帧动画的总结_vibe_7669549214266936617\\frames\\k06_04m05s.jpg"
+    },
+    {
+      "idx": 7,
+      "t": 249.0,
+      "ts": "04:09",
+      "file": "C:\\Users\\cronu\\Documents\\Workspace\\vidsum_out\\vibecoding大赏_三个月后对AI做帧动画的总结_vibe_7669549214266936617\\frames\\k07_04m09s.jpg"
+    },
+    {
+      "idx": 8,
+      "t": 273.0,
+      "ts": "04:33",
+      "file": "C:\\Users\\cronu\\Documents\\Workspace\\vidsum_out\\vibecoding大赏_三个月后对AI做帧动画的总结_vibe_7669549214266936617\\frames\\k08_04m33s.jpg"
+    },
+    {
+      "idx": 9,
+      "t": 297.0,
+      "ts": "04:57",
+      "file": "C:\\Users\\cronu\\Documents\\Workspace\\vidsum_out\\vibecoding大赏_三个月后对AI做帧动画的总结_vibe_7669549214266936617\\frames\\k09_04m57s.jpg"
+    },
+    {
+      "idx": 10,
+      "t": 385.0,
+      "ts": "06:25",
+      "file": "C:\\Users\\cronu\\Documents\\Workspace\\vidsum_out\\vibecoding大赏_三个月后对AI做帧动画的总结_vibe_7669549214266936617\\frames\\k10_06m25s.jpg"
+    }
+  ],
+  "contact_sheet": "C:\\Users\\cronu\\Documents\\Workspace\\vidsum_out\\vibecoding大赏_三个月后对AI做帧动画的总结_vibe_7669549214266936617\\contact_sheet.jpg",
+  "audio_chunks": [
+    {
+      "idx": 1,
+      "t0": 0.0,
+      "t1": 390.03,
+      "ts0": "00:00",
+      "ts1": "06:30",
+      "file": "C:\\Users\\cronu\\Documents\\Workspace\\vidsum_out\\vibecoding大赏_三个月后对AI做帧动画的总结_vibe_7669549214266936617\\audio\\audio.mp3",
+      "bytes": 3119820
+    }
+  ],
+  "transcript": null
+}

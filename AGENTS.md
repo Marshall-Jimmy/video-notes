@@ -15,7 +15,12 @@
 
 ## 当前状态
 
-已整理 24 期（清单见 `README.md`）。选题分六类：**技术实现**（火焰特效、雪天效果、页面框架、像素抖色、像素三渲二）、**视觉参考**（Fable 5.2 的油彩极光，唯一带原片的一期）、**方法论与 AI 协作**（立项三个入口、风格三层、AI 场景优化、半成品抢救）、**音乐与体验拆解**（小丑牌的 7/4）、**世界观盘点**（八种朋克）、**审美积累**（13~24 期，TJ Design Studio 一个账号 12 条，每条 8~10 张艺术风格卡片，全部无口播，见下方「整账号批处理」）。每期目录里有：
+已整理 38 期（清单见 `README.md`）。选题分六类：**技术实现**（火焰特效、雪天效果、页面框架、像素抖色、像素三渲二、格挡/刀光特效、动捕转动画、3D 角色管线）、
+**视觉参考**（Fable 5.2 的油彩极光，唯一带原片的一期；像素小宝的纯 AI Boss 战）、
+**方法论与 AI 协作**（立项三个入口、风格三层、AI 场景优化、半成品抢救、AI 帧动画/建模/K帧的三条流水线）、
+**音乐与体验拆解**（小丑牌的 7/4；像素小宝的 AI 配乐三连）、**世界观盘点**（八种朋克）、
+**审美积累**（13~24 期，TJ Design Studio 一个账号 12 条，每条 8~10 张艺术风格卡片，全部无口播，见下方「整账号批处理」）。
+25~38 期是**抖音 @像素小宝** 的 14 条教学（整账号批处理一次拿下，2026-11-30）。每期目录里有：
 
 ```
 <标题>_<作品ID>/
@@ -36,6 +41,18 @@
 抖音的「查看TA的更多作品」链接是**个人主页**，不是单条视频，`vidsum.py prepare` 解析不了。
 列清单这一步已经封装成 `tools/fetch_profile.py`（输入短链或 sec_uid，输出 `.posts.json`），流程是：
 
+0. **一次性批量下载 + 抽帧 + 导音轨**用 `tools/batch_prepare.py`（2026-11-30 新增，14 条一次跑完）：
+
+```bash
+python tools/fetch_profile.py "https://v.douyin.com/xxxx/" --out .posts.json --scroll 6
+# 把要做的 aweme_id 写进 .todo_ids.txt（一行一个，# 开头是注释）
+python tools/batch_prepare.py .posts.json --ids @.todo_ids.txt --max-frames 10 --skip-existing
+```
+
+它直接读 `.posts.json` 里的 `play_addr`（优先选 `video.bit_rate` 里码率最高的一路）下载，带 `Referer: https://www.douyin.com/`，
+然后复用 `keyframes.py` + `vidsum.split_audio` 抽帧导音轨、写 `meta.json` / `manifest.json`。
+⚠️ **采样缓存要写到系统临时目录**：workdir 下攒几百张图再 `shutil.rmtree` 会被安全策略拦下，脚本直接中断（踩过一次）。
+
 1. 有头浏览器打开 `https://www.douyin.com/user/<sec_uid>`，拦 `aweme/v1/web/aweme/post/` 接口，
    滚到底把 `aweme_list` 全拿到（含 `video.play_addr`、`stats`、`desc`）；
 2. 直接用 `play_addr` 下载（带 `Referer: https://www.douyin.com/`），**不必逐条再开浏览器**；
@@ -45,6 +62,14 @@
 5. 一条视频的正文往往就在**发布文案（desc）里全量存在**，逐字核对卡片文字后可以直接引用，不必逐张 OCR。
 
 > 铁律：先数切点再决定抽几帧。13~24 期第一版按通用算法只抽到 5~6 帧，漏掉一半卡片，返工过一次。
+
+> **批量的写摘要阶段可以并行**：25~38 期是 14 条口播片，下载/抽帧跑完后，按 2~3 条一组派给多个
+> general-purpose 子 agent，各自只负责自己的目录（转写、看图、写 summary、缩 cover、render），
+> 主 agent 只做验收（引用文件名与实际文件对照）、填 `build_index.py` 的 DATA、改 README、推送。
+> 派活时把规范写成一个共享文件（`.vidsum_task_spec.md`）让子 agent 自己读，比在 prompt 里复制一遍省钱且不易漏。
+> 子 agent 回话要求给 JSON（title / dur / cat / one / points），主 agent 拿来直接用。
+
+> 首页 `index.html` 的卡片**按期号倒序渲染**（新的在最上面），但 `DATA` 里仍按 01→38 顺序维护，别倒着写 `DATA`。
 
 > **有些账号抓不到（账号级限制，换方法也没用）**：作者开了「仅登录可见」时，`aweme/post` 会返回
 > `aweme_list: []` + `not_login_module`，页面只显示「看更多最新作品 → 登录」。已排除的可能：

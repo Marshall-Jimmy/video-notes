@@ -1,0 +1,95 @@
+{
+  "url": "https://www.douyin.com/video/7707140973536529702",
+  "platform": "抖音",
+  "kind": "video",
+  "title": "vibe知识大赏|游戏里的刀光是怎么做的？含自制工具 #vibe知识大赏  #ai新星计划 #抖音前沿科技首发计划 #AI做游戏 #开源工具",
+  "author": "像素小宝",
+  "description": "vibe知识大赏|游戏里的刀光是怎么做的？含自制工具 #vibe知识大赏  #ai新星计划 #抖音前沿科技首发计划 #AI做游戏 #开源工具",
+  "music": "@像素小宝创作的原声",
+  "stats": {
+    "digg": 9923,
+    "collect": 5049,
+    "comment": 225,
+    "share": 959
+  },
+  "duration": 203.22,
+  "duration_h": "03:23",
+  "size": "1920x1080",
+  "video": "C:\\Users\\cronu\\Documents\\Workspace\\vidsum_out\\vibe知识大赏_游戏里的刀光是怎么做的？含自制工具_vibe知_7707140973536529702\\source.mp4",
+  "workdir": "C:\\Users\\cronu\\Documents\\Workspace\\vidsum_out\\vibe知识大赏_游戏里的刀光是怎么做的？含自制工具_vibe知_7707140973536529702",
+  "frames": [
+    {
+      "idx": 1,
+      "t": 1.0,
+      "ts": "00:01",
+      "file": "C:\\Users\\cronu\\Documents\\Workspace\\vidsum_out\\vibe知识大赏_游戏里的刀光是怎么做的？含自制工具_vibe知_7707140973536529702\\frames\\k01_00m01s.jpg"
+    },
+    {
+      "idx": 2,
+      "t": 43.0,
+      "ts": "00:43",
+      "file": "C:\\Users\\cronu\\Documents\\Workspace\\vidsum_out\\vibe知识大赏_游戏里的刀光是怎么做的？含自制工具_vibe知_7707140973536529702\\frames\\k02_00m43s.jpg"
+    },
+    {
+      "idx": 3,
+      "t": 76.0,
+      "ts": "01:16",
+      "file": "C:\\Users\\cronu\\Documents\\Workspace\\vidsum_out\\vibe知识大赏_游戏里的刀光是怎么做的？含自制工具_vibe知_7707140973536529702\\frames\\k03_01m16s.jpg"
+    },
+    {
+      "idx": 4,
+      "t": 145.0,
+      "ts": "02:25",
+      "file": "C:\\Users\\cronu\\Documents\\Workspace\\vidsum_out\\vibe知识大赏_游戏里的刀光是怎么做的？含自制工具_vibe知_7707140973536529702\\frames\\k04_02m25s.jpg"
+    },
+    {
+      "idx": 5,
+      "t": 153.0,
+      "ts": "02:33",
+      "file": "C:\\Users\\cronu\\Documents\\Workspace\\vidsum_out\\vibe知识大赏_游戏里的刀光是怎么做的？含自制工具_vibe知_7707140973536529702\\frames\\k05_02m33s.jpg"
+    },
+    {
+      "idx": 6,
+      "t": 177.0,
+      "ts": "02:57",
+      "file": "C:\\Users\\cronu\\Documents\\Workspace\\vidsum_out\\vibe知识大赏_游戏里的刀光是怎么做的？含自制工具_vibe知_7707140973536529702\\frames\\k06_02m57s.jpg"
+    },
+    {
+      "idx": 7,
+      "t": 185.0,
+      "ts": "03:05",
+      "file": "C:\\Users\\cronu\\Documents\\Workspace\\vidsum_out\\vibe知识大赏_游戏里的刀光是怎么做的？含自制工具_vibe知_7707140973536529702\\frames\\k07_03m05s.jpg"
+    },
+    {
+      "idx": 8,
+      "t": 187.0,
+      "ts": "03:07",
+      "file": "C:\\Users\\cronu\\Documents\\Workspace\\vidsum_out\\vibe知识大赏_游戏里的刀光是怎么做的？含自制工具_vibe知_7707140973536529702\\frames\\k08_03m07s.jpg"
+    },
+    {
+      "idx": 9,
+      "t": 190.0,
+      "ts": "03:10",
+      "file": "C:\\Users\\cronu\\Documents\\Workspace\\vidsum_out\\vibe知识大赏_游戏里的刀光是怎么做的？含自制工具_vibe知_7707140973536529702\\frames\\k09_03m10s.jpg"
+    },
+    {
+      "idx": 10,
+      "t": 202.0,
+      "ts": "03:22",
+      "file": "C:\\Users\\cronu\\Documents\\Workspace\\vidsum_out\\vibe知识大赏_游戏里的刀光是怎么做的？含自制工具_vibe知_7707140973536529702\\frames\\k10_03m22s.jpg"
+    }
+  ],
+  "contact_sheet": "C:\\Users\\cronu\\Documents\\Workspace\\vidsum_out\\vibe知识大赏_游戏里的刀光是怎么做的？含自制工具_vibe知_7707140973536529702\\contact_sheet.jpg",
+  "audio_chunks": [
+    {
+      "idx": 1,
+      "t0": 0.0,
+      "t1": 203.22,
+      "ts0": "00:00",
+      "ts1": "03:23",
+      "file": "C:\\Users\\cronu\\Documents\\Workspace\\vidsum_out\\vibe知识大赏_游戏里的刀光是怎么做的？含自制工具_vibe知_7707140973536529702\\audio\\audio.mp3",
+      "bytes": 1625388
+    }
+  ],
+  "transcript": null
+}

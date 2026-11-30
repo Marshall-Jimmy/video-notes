@@ -1,0 +1,95 @@
+{
+  "url": "https://www.douyin.com/video/7700025435245038911",
+  "platform": "抖音",
+  "kind": "video",
+  "title": "vibe游戏大赏|用AI200天制作一个3D场景 #vibe知识大赏 #vibe游戏大赏 #ai新星计划 #像素小宝 #影之刃零",
+  "author": "像素小宝",
+  "description": "vibe游戏大赏|用AI200天制作一个3D场景 #vibe知识大赏 #vibe游戏大赏 #ai新星计划 #像素小宝 #影之刃零",
+  "music": "@像素小宝创作的原声",
+  "stats": {
+    "digg": 736,
+    "collect": 399,
+    "comment": 36,
+    "share": 110
+  },
+  "duration": 334.11,
+  "duration_h": "05:34",
+  "size": "1920x1080",
+  "video": "C:\\Users\\cronu\\Documents\\Workspace\\vidsum_out\\vibe游戏大赏_用AI200天制作一个3D场景_vibe知识大_7700025435245038911\\source.mp4",
+  "workdir": "C:\\Users\\cronu\\Documents\\Workspace\\vidsum_out\\vibe游戏大赏_用AI200天制作一个3D场景_vibe知识大_7700025435245038911",
+  "frames": [
+    {
+      "idx": 1,
+      "t": 1.0,
+      "ts": "00:01",
+      "file": "C:\\Users\\cronu\\Documents\\Workspace\\vidsum_out\\vibe游戏大赏_用AI200天制作一个3D场景_vibe知识大_7700025435245038911\\frames\\k01_00m01s.jpg"
+    },
+    {
+      "idx": 2,
+      "t": 38.0,
+      "ts": "00:38",
+      "file": "C:\\Users\\cronu\\Documents\\Workspace\\vidsum_out\\vibe游戏大赏_用AI200天制作一个3D场景_vibe知识大_7700025435245038911\\frames\\k02_00m38s.jpg"
+    },
+    {
+      "idx": 3,
+      "t": 140.0,
+      "ts": "02:20",
+      "file": "C:\\Users\\cronu\\Documents\\Workspace\\vidsum_out\\vibe游戏大赏_用AI200天制作一个3D场景_vibe知识大_7700025435245038911\\frames\\k03_02m20s.jpg"
+    },
+    {
+      "idx": 4,
+      "t": 171.0,
+      "ts": "02:51",
+      "file": "C:\\Users\\cronu\\Documents\\Workspace\\vidsum_out\\vibe游戏大赏_用AI200天制作一个3D场景_vibe知识大_7700025435245038911\\frames\\k04_02m51s.jpg"
+    },
+    {
+      "idx": 5,
+      "t": 215.0,
+      "ts": "03:35",
+      "file": "C:\\Users\\cronu\\Documents\\Workspace\\vidsum_out\\vibe游戏大赏_用AI200天制作一个3D场景_vibe知识大_7700025435245038911\\frames\\k05_03m35s.jpg"
+    },
+    {
+      "idx": 6,
+      "t": 265.0,
+      "ts": "04:25",
+      "file": "C:\\Users\\cronu\\Documents\\Workspace\\vidsum_out\\vibe游戏大赏_用AI200天制作一个3D场景_vibe知识大_7700025435245038911\\frames\\k06_04m25s.jpg"
+    },
+    {
+      "idx": 7,
+      "t": 281.0,
+      "ts": "04:41",
+      "file": "C:\\Users\\cronu\\Documents\\Workspace\\vidsum_out\\vibe游戏大赏_用AI200天制作一个3D场景_vibe知识大_7700025435245038911\\frames\\k07_04m41s.jpg"
+    },
+    {
+      "idx": 8,
+      "t": 285.0,
+      "ts": "04:45",
+      "file": "C:\\Users\\cronu\\Documents\\Workspace\\vidsum_out\\vibe游戏大赏_用AI200天制作一个3D场景_vibe知识大_7700025435245038911\\frames\\k08_04m45s.jpg"
+    },
+    {
+      "idx": 9,
+      "t": 314.0,
+      "ts": "05:14",
+      "file": "C:\\Users\\cronu\\Documents\\Workspace\\vidsum_out\\vibe游戏大赏_用AI200天制作一个3D场景_vibe知识大_7700025435245038911\\frames\\k09_05m14s.jpg"
+    },
+    {
+      "idx": 10,
+      "t": 333.0,
+      "ts": "05:33",
+      "file": "C:\\Users\\cronu\\Documents\\Workspace\\vidsum_out\\vibe游戏大赏_用AI200天制作一个3D场景_vibe知识大_7700025435245038911\\frames\\k10_05m33s.jpg"
+    }
+  ],
+  "contact_sheet": "C:\\Users\\cronu\\Documents\\Workspace\\vidsum_out\\vibe游戏大赏_用AI200天制作一个3D场景_vibe知识大_7700025435245038911\\contact_sheet.jpg",
+  "audio_chunks": [
+    {
+      "idx": 1,
+      "t0": 0.0,
+      "t1": 334.11,
+      "ts0": "00:00",
+      "ts1": "05:34",
+      "file": "C:\\Users\\cronu\\Documents\\Workspace\\vidsum_out\\vibe游戏大赏_用AI200天制作一个3D场景_vibe知识大_7700025435245038911\\audio\\audio.mp3",
+      "bytes": 2672556
+    }
+  ],
+  "transcript": null
+}

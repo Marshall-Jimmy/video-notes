@@ -1,0 +1,95 @@
+{
+  "url": "https://www.douyin.com/video/7694291403769171250",
+  "platform": "抖音",
+  "kind": "video",
+  "title": "vibe知识大赏|claude和codex分别是如何写歌的？ #vibe知识大赏   #AI音乐 #游戏音乐 #claude #ai新星计划",
+  "author": "像素小宝",
+  "description": "vibe知识大赏|claude和codex分别是如何写歌的？ #vibe知识大赏   #AI音乐 #游戏音乐 #claude #ai新星计划",
+  "music": "@像素小宝创作的原声",
+  "stats": {
+    "digg": 296,
+    "collect": 145,
+    "comment": 29,
+    "share": 36
+  },
+  "duration": 282.4,
+  "duration_h": "04:42",
+  "size": "1080x1920",
+  "video": "C:\\Users\\cronu\\Documents\\Workspace\\vidsum_out\\vibe知识大赏_claude和codex分别是如何写歌的？_v_7694291403769171250\\source.mp4",
+  "workdir": "C:\\Users\\cronu\\Documents\\Workspace\\vidsum_out\\vibe知识大赏_claude和codex分别是如何写歌的？_v_7694291403769171250",
+  "frames": [
+    {
+      "idx": 1,
+      "t": 0.0,
+      "ts": "00:00",
+      "file": "C:\\Users\\cronu\\Documents\\Workspace\\vidsum_out\\vibe知识大赏_claude和codex分别是如何写歌的？_v_7694291403769171250\\frames\\k01_00m00s.jpg"
+    },
+    {
+      "idx": 2,
+      "t": 39.0,
+      "ts": "00:39",
+      "file": "C:\\Users\\cronu\\Documents\\Workspace\\vidsum_out\\vibe知识大赏_claude和codex分别是如何写歌的？_v_7694291403769171250\\frames\\k02_00m39s.jpg"
+    },
+    {
+      "idx": 3,
+      "t": 69.0,
+      "ts": "01:09",
+      "file": "C:\\Users\\cronu\\Documents\\Workspace\\vidsum_out\\vibe知识大赏_claude和codex分别是如何写歌的？_v_7694291403769171250\\frames\\k03_01m09s.jpg"
+    },
+    {
+      "idx": 4,
+      "t": 71.0,
+      "ts": "01:11",
+      "file": "C:\\Users\\cronu\\Documents\\Workspace\\vidsum_out\\vibe知识大赏_claude和codex分别是如何写歌的？_v_7694291403769171250\\frames\\k04_01m11s.jpg"
+    },
+    {
+      "idx": 5,
+      "t": 73.0,
+      "ts": "01:13",
+      "file": "C:\\Users\\cronu\\Documents\\Workspace\\vidsum_out\\vibe知识大赏_claude和codex分别是如何写歌的？_v_7694291403769171250\\frames\\k05_01m13s.jpg"
+    },
+    {
+      "idx": 6,
+      "t": 75.0,
+      "ts": "01:15",
+      "file": "C:\\Users\\cronu\\Documents\\Workspace\\vidsum_out\\vibe知识大赏_claude和codex分别是如何写歌的？_v_7694291403769171250\\frames\\k06_01m15s.jpg"
+    },
+    {
+      "idx": 7,
+      "t": 156.0,
+      "ts": "02:36",
+      "file": "C:\\Users\\cronu\\Documents\\Workspace\\vidsum_out\\vibe知识大赏_claude和codex分别是如何写歌的？_v_7694291403769171250\\frames\\k07_02m36s.jpg"
+    },
+    {
+      "idx": 8,
+      "t": 274.0,
+      "ts": "04:34",
+      "file": "C:\\Users\\cronu\\Documents\\Workspace\\vidsum_out\\vibe知识大赏_claude和codex分别是如何写歌的？_v_7694291403769171250\\frames\\k08_04m34s.jpg"
+    },
+    {
+      "idx": 9,
+      "t": 276.0,
+      "ts": "04:36",
+      "file": "C:\\Users\\cronu\\Documents\\Workspace\\vidsum_out\\vibe知识大赏_claude和codex分别是如何写歌的？_v_7694291403769171250\\frames\\k09_04m36s.jpg"
+    },
+    {
+      "idx": 10,
+      "t": 280.0,
+      "ts": "04:40",
+      "file": "C:\\Users\\cronu\\Documents\\Workspace\\vidsum_out\\vibe知识大赏_claude和codex分别是如何写歌的？_v_7694291403769171250\\frames\\k10_04m40s.jpg"
+    }
+  ],
+  "contact_sheet": "C:\\Users\\cronu\\Documents\\Workspace\\vidsum_out\\vibe知识大赏_claude和codex分别是如何写歌的？_v_7694291403769171250\\contact_sheet.jpg",
+  "audio_chunks": [
+    {
+      "idx": 1,
+      "t0": 0.0,
+      "t1": 282.4,
+      "ts0": "00:00",
+      "ts1": "04:42",
+      "file": "C:\\Users\\cronu\\Documents\\Workspace\\vidsum_out\\vibe知识大赏_claude和codex分别是如何写歌的？_v_7694291403769171250\\audio\\audio.mp3",
+      "bytes": 2258700
+    }
+  ],
+  "transcript": null
+}

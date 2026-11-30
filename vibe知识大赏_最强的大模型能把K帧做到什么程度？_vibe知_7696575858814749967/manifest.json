@@ -1,0 +1,95 @@
+{
+  "url": "https://www.douyin.com/video/7696575858814749967",
+  "platform": "抖音",
+  "kind": "video",
+  "title": "vibe知识大赏|最强的大模型能把K帧做到什么程度？ #vibe知识大赏 #AI新星计划 #抖音前沿科技首发计划 #blender #claude",
+  "author": "像素小宝",
+  "description": "vibe知识大赏|最强的大模型能把K帧做到什么程度？ #vibe知识大赏 #AI新星计划 #抖音前沿科技首发计划 #blender #claude",
+  "music": "@像素小宝创作的原声",
+  "stats": {
+    "digg": 994,
+    "collect": 479,
+    "comment": 57,
+    "share": 122
+  },
+  "duration": 204.01,
+  "duration_h": "03:24",
+  "size": "1920x1080",
+  "video": "C:\\Users\\cronu\\Documents\\Workspace\\vidsum_out\\vibe知识大赏_最强的大模型能把K帧做到什么程度？_vibe知_7696575858814749967\\source.mp4",
+  "workdir": "C:\\Users\\cronu\\Documents\\Workspace\\vidsum_out\\vibe知识大赏_最强的大模型能把K帧做到什么程度？_vibe知_7696575858814749967",
+  "frames": [
+    {
+      "idx": 1,
+      "t": 0.0,
+      "ts": "00:00",
+      "file": "C:\\Users\\cronu\\Documents\\Workspace\\vidsum_out\\vibe知识大赏_最强的大模型能把K帧做到什么程度？_vibe知_7696575858814749967\\frames\\k01_00m00s.jpg"
+    },
+    {
+      "idx": 2,
+      "t": 9.0,
+      "ts": "00:09",
+      "file": "C:\\Users\\cronu\\Documents\\Workspace\\vidsum_out\\vibe知识大赏_最强的大模型能把K帧做到什么程度？_vibe知_7696575858814749967\\frames\\k02_00m09s.jpg"
+    },
+    {
+      "idx": 3,
+      "t": 26.0,
+      "ts": "00:26",
+      "file": "C:\\Users\\cronu\\Documents\\Workspace\\vidsum_out\\vibe知识大赏_最强的大模型能把K帧做到什么程度？_vibe知_7696575858814749967\\frames\\k03_00m26s.jpg"
+    },
+    {
+      "idx": 4,
+      "t": 31.0,
+      "ts": "00:31",
+      "file": "C:\\Users\\cronu\\Documents\\Workspace\\vidsum_out\\vibe知识大赏_最强的大模型能把K帧做到什么程度？_vibe知_7696575858814749967\\frames\\k04_00m31s.jpg"
+    },
+    {
+      "idx": 5,
+      "t": 116.0,
+      "ts": "01:56",
+      "file": "C:\\Users\\cronu\\Documents\\Workspace\\vidsum_out\\vibe知识大赏_最强的大模型能把K帧做到什么程度？_vibe知_7696575858814749967\\frames\\k05_01m56s.jpg"
+    },
+    {
+      "idx": 6,
+      "t": 137.0,
+      "ts": "02:17",
+      "file": "C:\\Users\\cronu\\Documents\\Workspace\\vidsum_out\\vibe知识大赏_最强的大模型能把K帧做到什么程度？_vibe知_7696575858814749967\\frames\\k06_02m17s.jpg"
+    },
+    {
+      "idx": 7,
+      "t": 144.0,
+      "ts": "02:24",
+      "file": "C:\\Users\\cronu\\Documents\\Workspace\\vidsum_out\\vibe知识大赏_最强的大模型能把K帧做到什么程度？_vibe知_7696575858814749967\\frames\\k07_02m24s.jpg"
+    },
+    {
+      "idx": 8,
+      "t": 163.0,
+      "ts": "02:43",
+      "file": "C:\\Users\\cronu\\Documents\\Workspace\\vidsum_out\\vibe知识大赏_最强的大模型能把K帧做到什么程度？_vibe知_7696575858814749967\\frames\\k08_02m43s.jpg"
+    },
+    {
+      "idx": 9,
+      "t": 181.0,
+      "ts": "03:01",
+      "file": "C:\\Users\\cronu\\Documents\\Workspace\\vidsum_out\\vibe知识大赏_最强的大模型能把K帧做到什么程度？_vibe知_7696575858814749967\\frames\\k09_03m01s.jpg"
+    },
+    {
+      "idx": 10,
+      "t": 202.0,
+      "ts": "03:22",
+      "file": "C:\\Users\\cronu\\Documents\\Workspace\\vidsum_out\\vibe知识大赏_最强的大模型能把K帧做到什么程度？_vibe知_7696575858814749967\\frames\\k10_03m22s.jpg"
+    }
+  ],
+  "contact_sheet": "C:\\Users\\cronu\\Documents\\Workspace\\vidsum_out\\vibe知识大赏_最强的大模型能把K帧做到什么程度？_vibe知_7696575858814749967\\contact_sheet.jpg",
+  "audio_chunks": [
+    {
+      "idx": 1,
+      "t0": 0.0,
+      "t1": 204.01,
+      "ts0": "00:00",
+      "ts1": "03:24",
+      "file": "C:\\Users\\cronu\\Documents\\Workspace\\vidsum_out\\vibe知识大赏_最强的大模型能把K帧做到什么程度？_vibe知_7696575858814749967\\audio\\audio.mp3",
+      "bytes": 1631724
+    }
+  ],
+  "transcript": null
+}

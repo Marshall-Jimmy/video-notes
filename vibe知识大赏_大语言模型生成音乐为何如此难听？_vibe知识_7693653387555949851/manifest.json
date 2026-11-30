@@ -1,0 +1,95 @@
+{
+  "url": "https://www.douyin.com/video/7693653387555949851",
+  "platform": "抖音",
+  "kind": "video",
+  "title": "vibe知识大赏|大语言模型生成音乐为何如此难听？ #vibe知识大赏 #BGM #ai新星计划 #suno #ai音乐",
+  "author": "像素小宝",
+  "description": "vibe知识大赏|大语言模型生成音乐为何如此难听？ #vibe知识大赏 #BGM #ai新星计划 #suno #ai音乐",
+  "music": "@像素小宝创作的原声",
+  "stats": {
+    "digg": 2283,
+    "collect": 1512,
+    "comment": 112,
+    "share": 417
+  },
+  "duration": 252.1,
+  "duration_h": "04:12",
+  "size": "1080x1920",
+  "video": "C:\\Users\\cronu\\Documents\\Workspace\\vidsum_out\\vibe知识大赏_大语言模型生成音乐为何如此难听？_vibe知识_7693653387555949851\\source.mp4",
+  "workdir": "C:\\Users\\cronu\\Documents\\Workspace\\vidsum_out\\vibe知识大赏_大语言模型生成音乐为何如此难听？_vibe知识_7693653387555949851",
+  "frames": [
+    {
+      "idx": 1,
+      "t": 2.0,
+      "ts": "00:02",
+      "file": "C:\\Users\\cronu\\Documents\\Workspace\\vidsum_out\\vibe知识大赏_大语言模型生成音乐为何如此难听？_vibe知识_7693653387555949851\\frames\\k01_00m02s.jpg"
+    },
+    {
+      "idx": 2,
+      "t": 19.0,
+      "ts": "00:19",
+      "file": "C:\\Users\\cronu\\Documents\\Workspace\\vidsum_out\\vibe知识大赏_大语言模型生成音乐为何如此难听？_vibe知识_7693653387555949851\\frames\\k02_00m19s.jpg"
+    },
+    {
+      "idx": 3,
+      "t": 29.0,
+      "ts": "00:29",
+      "file": "C:\\Users\\cronu\\Documents\\Workspace\\vidsum_out\\vibe知识大赏_大语言模型生成音乐为何如此难听？_vibe知识_7693653387555949851\\frames\\k03_00m29s.jpg"
+    },
+    {
+      "idx": 4,
+      "t": 188.0,
+      "ts": "03:08",
+      "file": "C:\\Users\\cronu\\Documents\\Workspace\\vidsum_out\\vibe知识大赏_大语言模型生成音乐为何如此难听？_vibe知识_7693653387555949851\\frames\\k04_03m08s.jpg"
+    },
+    {
+      "idx": 5,
+      "t": 213.0,
+      "ts": "03:33",
+      "file": "C:\\Users\\cronu\\Documents\\Workspace\\vidsum_out\\vibe知识大赏_大语言模型生成音乐为何如此难听？_vibe知识_7693653387555949851\\frames\\k05_03m33s.jpg"
+    },
+    {
+      "idx": 6,
+      "t": 234.0,
+      "ts": "03:54",
+      "file": "C:\\Users\\cronu\\Documents\\Workspace\\vidsum_out\\vibe知识大赏_大语言模型生成音乐为何如此难听？_vibe知识_7693653387555949851\\frames\\k06_03m54s.jpg"
+    },
+    {
+      "idx": 7,
+      "t": 238.0,
+      "ts": "03:58",
+      "file": "C:\\Users\\cronu\\Documents\\Workspace\\vidsum_out\\vibe知识大赏_大语言模型生成音乐为何如此难听？_vibe知识_7693653387555949851\\frames\\k07_03m58s.jpg"
+    },
+    {
+      "idx": 8,
+      "t": 241.0,
+      "ts": "04:01",
+      "file": "C:\\Users\\cronu\\Documents\\Workspace\\vidsum_out\\vibe知识大赏_大语言模型生成音乐为何如此难听？_vibe知识_7693653387555949851\\frames\\k08_04m01s.jpg"
+    },
+    {
+      "idx": 9,
+      "t": 243.0,
+      "ts": "04:03",
+      "file": "C:\\Users\\cronu\\Documents\\Workspace\\vidsum_out\\vibe知识大赏_大语言模型生成音乐为何如此难听？_vibe知识_7693653387555949851\\frames\\k09_04m03s.jpg"
+    },
+    {
+      "idx": 10,
+      "t": 251.0,
+      "ts": "04:11",
+      "file": "C:\\Users\\cronu\\Documents\\Workspace\\vidsum_out\\vibe知识大赏_大语言模型生成音乐为何如此难听？_vibe知识_7693653387555949851\\frames\\k10_04m11s.jpg"
+    }
+  ],
+  "contact_sheet": "C:\\Users\\cronu\\Documents\\Workspace\\vidsum_out\\vibe知识大赏_大语言模型生成音乐为何如此难听？_vibe知识_7693653387555949851\\contact_sheet.jpg",
+  "audio_chunks": [
+    {
+      "idx": 1,
+      "t0": 0.0,
+      "t1": 252.1,
+      "ts0": "00:00",
+      "ts1": "04:12",
+      "file": "C:\\Users\\cronu\\Documents\\Workspace\\vidsum_out\\vibe知识大赏_大语言模型生成音乐为何如此难听？_vibe知识_7693653387555949851\\audio\\audio.mp3",
+      "bytes": 2016492
+    }
+  ],
+  "transcript": null
+}

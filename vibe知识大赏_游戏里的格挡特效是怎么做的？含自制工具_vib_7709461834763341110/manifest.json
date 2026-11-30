@@ -1,0 +1,95 @@
+{
+  "url": "https://www.douyin.com/video/7709461834763341110",
+  "platform": "抖音",
+  "kind": "video",
+  "title": "vibe知识大赏|游戏里的格挡特效是怎么做的？含自制工具 #vibe知识大赏  #ai新星计划 #抖音前沿科技首发计划 #AI做游戏 #游戏特效",
+  "author": "像素小宝",
+  "description": "vibe知识大赏|游戏里的格挡特效是怎么做的？含自制工具 #vibe知识大赏  #ai新星计划 #抖音前沿科技首发计划 #AI做游戏 #游戏特效",
+  "music": "@像素小宝创作的原声",
+  "stats": {
+    "digg": 1599,
+    "collect": 417,
+    "comment": 18,
+    "share": 84
+  },
+  "duration": 215.27,
+  "duration_h": "03:35",
+  "size": "1920x1080",
+  "video": "C:\\Users\\cronu\\Documents\\Workspace\\vidsum_out\\vibe知识大赏_游戏里的格挡特效是怎么做的？含自制工具_vib_7709461834763341110\\source.mp4",
+  "workdir": "C:\\Users\\cronu\\Documents\\Workspace\\vidsum_out\\vibe知识大赏_游戏里的格挡特效是怎么做的？含自制工具_vib_7709461834763341110",
+  "frames": [
+    {
+      "idx": 1,
+      "t": 0.0,
+      "ts": "00:00",
+      "file": "C:\\Users\\cronu\\Documents\\Workspace\\vidsum_out\\vibe知识大赏_游戏里的格挡特效是怎么做的？含自制工具_vib_7709461834763341110\\frames\\k01_00m00s.jpg"
+    },
+    {
+      "idx": 2,
+      "t": 8.0,
+      "ts": "00:08",
+      "file": "C:\\Users\\cronu\\Documents\\Workspace\\vidsum_out\\vibe知识大赏_游戏里的格挡特效是怎么做的？含自制工具_vib_7709461834763341110\\frames\\k02_00m08s.jpg"
+    },
+    {
+      "idx": 3,
+      "t": 38.0,
+      "ts": "00:38",
+      "file": "C:\\Users\\cronu\\Documents\\Workspace\\vidsum_out\\vibe知识大赏_游戏里的格挡特效是怎么做的？含自制工具_vib_7709461834763341110\\frames\\k03_00m38s.jpg"
+    },
+    {
+      "idx": 4,
+      "t": 67.0,
+      "ts": "01:07",
+      "file": "C:\\Users\\cronu\\Documents\\Workspace\\vidsum_out\\vibe知识大赏_游戏里的格挡特效是怎么做的？含自制工具_vib_7709461834763341110\\frames\\k04_01m07s.jpg"
+    },
+    {
+      "idx": 5,
+      "t": 171.0,
+      "ts": "02:51",
+      "file": "C:\\Users\\cronu\\Documents\\Workspace\\vidsum_out\\vibe知识大赏_游戏里的格挡特效是怎么做的？含自制工具_vib_7709461834763341110\\frames\\k05_02m51s.jpg"
+    },
+    {
+      "idx": 6,
+      "t": 176.0,
+      "ts": "02:56",
+      "file": "C:\\Users\\cronu\\Documents\\Workspace\\vidsum_out\\vibe知识大赏_游戏里的格挡特效是怎么做的？含自制工具_vib_7709461834763341110\\frames\\k06_02m56s.jpg"
+    },
+    {
+      "idx": 7,
+      "t": 186.0,
+      "ts": "03:06",
+      "file": "C:\\Users\\cronu\\Documents\\Workspace\\vidsum_out\\vibe知识大赏_游戏里的格挡特效是怎么做的？含自制工具_vib_7709461834763341110\\frames\\k07_03m06s.jpg"
+    },
+    {
+      "idx": 8,
+      "t": 190.0,
+      "ts": "03:10",
+      "file": "C:\\Users\\cronu\\Documents\\Workspace\\vidsum_out\\vibe知识大赏_游戏里的格挡特效是怎么做的？含自制工具_vib_7709461834763341110\\frames\\k08_03m10s.jpg"
+    },
+    {
+      "idx": 9,
+      "t": 208.0,
+      "ts": "03:28",
+      "file": "C:\\Users\\cronu\\Documents\\Workspace\\vidsum_out\\vibe知识大赏_游戏里的格挡特效是怎么做的？含自制工具_vib_7709461834763341110\\frames\\k09_03m28s.jpg"
+    },
+    {
+      "idx": 10,
+      "t": 214.0,
+      "ts": "03:34",
+      "file": "C:\\Users\\cronu\\Documents\\Workspace\\vidsum_out\\vibe知识大赏_游戏里的格挡特效是怎么做的？含自制工具_vib_7709461834763341110\\frames\\k10_03m34s.jpg"
+    }
+  ],
+  "contact_sheet": "C:\\Users\\cronu\\Documents\\Workspace\\vidsum_out\\vibe知识大赏_游戏里的格挡特效是怎么做的？含自制工具_vib_7709461834763341110\\contact_sheet.jpg",
+  "audio_chunks": [
+    {
+      "idx": 1,
+      "t0": 0.0,
+      "t1": 215.27,
+      "ts0": "00:00",
+      "ts1": "03:35",
+      "file": "C:\\Users\\cronu\\Documents\\Workspace\\vidsum_out\\vibe知识大赏_游戏里的格挡特效是怎么做的？含自制工具_vib_7709461834763341110\\audio\\audio.mp3",
+      "bytes": 1721292
+    }
+  ],
+  "transcript": null
+}

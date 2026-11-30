@@ -7,6 +7,13 @@ audio/
 # 抽帧缓存
 .cand/
 
+# 批处理临时文件（作品列表 / 待办清单 / 作业规范 / 日志）
+.posts*.json
+.todo_ids.txt
+.vidsum_task_spec.md
+.batch_prepare.log
+.cover_check.jpg
+
 # 系统/编辑器杂物
 .DS_Store
 Thumbs.db

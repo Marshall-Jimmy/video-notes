@@ -1,0 +1,95 @@
+{
+  "url": "https://www.douyin.com/video/7699417077941144851",
+  "platform": "抖音",
+  "kind": "video",
+  "title": "不消耗大语言TOKEN实现视频动补 #AI新星计划 #抖音前沿科技首发计划 #vibe知识大赏  #硬核玩家计划 #动作捕捉",
+  "author": "像素小宝",
+  "description": "不消耗大语言TOKEN实现视频动补 #AI新星计划 #抖音前沿科技首发计划 #vibe知识大赏  #硬核玩家计划 #动作捕捉",
+  "music": "@像素小宝创作的原声",
+  "stats": {
+    "digg": 1275,
+    "collect": 1294,
+    "comment": 54,
+    "share": 274
+  },
+  "duration": 149.73,
+  "duration_h": "02:30",
+  "size": "1920x1080",
+  "video": "C:\\Users\\cronu\\Documents\\Workspace\\vidsum_out\\不消耗大语言TOKEN实现视频动补_AI新星计划_抖音前沿科技首_7699417077941144851\\source.mp4",
+  "workdir": "C:\\Users\\cronu\\Documents\\Workspace\\vidsum_out\\不消耗大语言TOKEN实现视频动补_AI新星计划_抖音前沿科技首_7699417077941144851",
+  "frames": [
+    {
+      "idx": 1,
+      "t": 1.0,
+      "ts": "00:01",
+      "file": "C:\\Users\\cronu\\Documents\\Workspace\\vidsum_out\\不消耗大语言TOKEN实现视频动补_AI新星计划_抖音前沿科技首_7699417077941144851\\frames\\k01_00m01s.jpg"
+    },
+    {
+      "idx": 2,
+      "t": 28.0,
+      "ts": "00:28",
+      "file": "C:\\Users\\cronu\\Documents\\Workspace\\vidsum_out\\不消耗大语言TOKEN实现视频动补_AI新星计划_抖音前沿科技首_7699417077941144851\\frames\\k02_00m28s.jpg"
+    },
+    {
+      "idx": 3,
+      "t": 32.0,
+      "ts": "00:32",
+      "file": "C:\\Users\\cronu\\Documents\\Workspace\\vidsum_out\\不消耗大语言TOKEN实现视频动补_AI新星计划_抖音前沿科技首_7699417077941144851\\frames\\k03_00m32s.jpg"
+    },
+    {
+      "idx": 4,
+      "t": 78.0,
+      "ts": "01:18",
+      "file": "C:\\Users\\cronu\\Documents\\Workspace\\vidsum_out\\不消耗大语言TOKEN实现视频动补_AI新星计划_抖音前沿科技首_7699417077941144851\\frames\\k04_01m18s.jpg"
+    },
+    {
+      "idx": 5,
+      "t": 110.5,
+      "ts": "01:50",
+      "file": "C:\\Users\\cronu\\Documents\\Workspace\\vidsum_out\\不消耗大语言TOKEN实现视频动补_AI新星计划_抖音前沿科技首_7699417077941144851\\frames\\k05_01m50s.jpg"
+    },
+    {
+      "idx": 6,
+      "t": 117.5,
+      "ts": "01:58",
+      "file": "C:\\Users\\cronu\\Documents\\Workspace\\vidsum_out\\不消耗大语言TOKEN实现视频动补_AI新星计划_抖音前沿科技首_7699417077941144851\\frames\\k06_01m58s.jpg"
+    },
+    {
+      "idx": 7,
+      "t": 121.5,
+      "ts": "02:02",
+      "file": "C:\\Users\\cronu\\Documents\\Workspace\\vidsum_out\\不消耗大语言TOKEN实现视频动补_AI新星计划_抖音前沿科技首_7699417077941144851\\frames\\k07_02m02s.jpg"
+    },
+    {
+      "idx": 8,
+      "t": 136.5,
+      "ts": "02:16",
+      "file": "C:\\Users\\cronu\\Documents\\Workspace\\vidsum_out\\不消耗大语言TOKEN实现视频动补_AI新星计划_抖音前沿科技首_7699417077941144851\\frames\\k08_02m16s.jpg"
+    },
+    {
+      "idx": 9,
+      "t": 141.5,
+      "ts": "02:22",
+      "file": "C:\\Users\\cronu\\Documents\\Workspace\\vidsum_out\\不消耗大语言TOKEN实现视频动补_AI新星计划_抖音前沿科技首_7699417077941144851\\frames\\k09_02m22s.jpg"
+    },
+    {
+      "idx": 10,
+      "t": 149.5,
+      "ts": "02:30",
+      "file": "C:\\Users\\cronu\\Documents\\Workspace\\vidsum_out\\不消耗大语言TOKEN实现视频动补_AI新星计划_抖音前沿科技首_7699417077941144851\\frames\\k10_02m30s.jpg"
+    }
+  ],
+  "contact_sheet": "C:\\Users\\cronu\\Documents\\Workspace\\vidsum_out\\不消耗大语言TOKEN实现视频动补_AI新星计划_抖音前沿科技首_7699417077941144851\\contact_sheet.jpg",
+  "audio_chunks": [
+    {
+      "idx": 1,
+      "t0": 0.0,
+      "t1": 149.73,
+      "ts0": "00:00",
+      "ts1": "02:30",
+      "file": "C:\\Users\\cronu\\Documents\\Workspace\\vidsum_out\\不消耗大语言TOKEN实现视频动补_AI新星计划_抖音前沿科技首_7699417077941144851\\audio\\audio.mp3",
+      "bytes": 1197420
+    }
+  ],
+  "transcript": null
+}

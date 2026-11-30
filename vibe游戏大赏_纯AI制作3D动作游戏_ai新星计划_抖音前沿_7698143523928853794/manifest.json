@@ -1,0 +1,95 @@
+{
+  "url": "https://www.douyin.com/video/7698143523928853794",
+  "platform": "抖音",
+  "kind": "video",
+  "title": "vibe游戏大赏|纯AI制作3D动作游戏 #ai新星计划  #抖音前沿科技首发计划 #vibe游戏大赏  #动作游戏 #AI游戏",
+  "author": "像素小宝",
+  "description": "vibe游戏大赏|纯AI制作3D动作游戏 #ai新星计划  #抖音前沿科技首发计划 #vibe游戏大赏  #动作游戏 #AI游戏",
+  "music": "@像素小宝创作的原声",
+  "stats": {
+    "digg": 1772,
+    "collect": 917,
+    "comment": 420,
+    "share": 464
+  },
+  "duration": 264.64,
+  "duration_h": "04:25",
+  "size": "1920x1080",
+  "video": "C:\\Users\\cronu\\Documents\\Workspace\\vidsum_out\\vibe游戏大赏_纯AI制作3D动作游戏_ai新星计划_抖音前沿_7698143523928853794\\source.mp4",
+  "workdir": "C:\\Users\\cronu\\Documents\\Workspace\\vidsum_out\\vibe游戏大赏_纯AI制作3D动作游戏_ai新星计划_抖音前沿_7698143523928853794",
+  "frames": [
+    {
+      "idx": 1,
+      "t": 1.0,
+      "ts": "00:01",
+      "file": "C:\\Users\\cronu\\Documents\\Workspace\\vidsum_out\\vibe游戏大赏_纯AI制作3D动作游戏_ai新星计划_抖音前沿_7698143523928853794\\frames\\k01_00m01s.jpg"
+    },
+    {
+      "idx": 2,
+      "t": 17.0,
+      "ts": "00:17",
+      "file": "C:\\Users\\cronu\\Documents\\Workspace\\vidsum_out\\vibe游戏大赏_纯AI制作3D动作游戏_ai新星计划_抖音前沿_7698143523928853794\\frames\\k02_00m17s.jpg"
+    },
+    {
+      "idx": 3,
+      "t": 23.0,
+      "ts": "00:23",
+      "file": "C:\\Users\\cronu\\Documents\\Workspace\\vidsum_out\\vibe游戏大赏_纯AI制作3D动作游戏_ai新星计划_抖音前沿_7698143523928853794\\frames\\k03_00m23s.jpg"
+    },
+    {
+      "idx": 4,
+      "t": 25.0,
+      "ts": "00:25",
+      "file": "C:\\Users\\cronu\\Documents\\Workspace\\vidsum_out\\vibe游戏大赏_纯AI制作3D动作游戏_ai新星计划_抖音前沿_7698143523928853794\\frames\\k04_00m25s.jpg"
+    },
+    {
+      "idx": 5,
+      "t": 35.0,
+      "ts": "00:35",
+      "file": "C:\\Users\\cronu\\Documents\\Workspace\\vidsum_out\\vibe游戏大赏_纯AI制作3D动作游戏_ai新星计划_抖音前沿_7698143523928853794\\frames\\k05_00m35s.jpg"
+    },
+    {
+      "idx": 6,
+      "t": 37.0,
+      "ts": "00:37",
+      "file": "C:\\Users\\cronu\\Documents\\Workspace\\vidsum_out\\vibe游戏大赏_纯AI制作3D动作游戏_ai新星计划_抖音前沿_7698143523928853794\\frames\\k06_00m37s.jpg"
+    },
+    {
+      "idx": 7,
+      "t": 83.0,
+      "ts": "01:23",
+      "file": "C:\\Users\\cronu\\Documents\\Workspace\\vidsum_out\\vibe游戏大赏_纯AI制作3D动作游戏_ai新星计划_抖音前沿_7698143523928853794\\frames\\k07_01m23s.jpg"
+    },
+    {
+      "idx": 8,
+      "t": 203.0,
+      "ts": "03:23",
+      "file": "C:\\Users\\cronu\\Documents\\Workspace\\vidsum_out\\vibe游戏大赏_纯AI制作3D动作游戏_ai新星计划_抖音前沿_7698143523928853794\\frames\\k08_03m23s.jpg"
+    },
+    {
+      "idx": 9,
+      "t": 234.0,
+      "ts": "03:54",
+      "file": "C:\\Users\\cronu\\Documents\\Workspace\\vidsum_out\\vibe游戏大赏_纯AI制作3D动作游戏_ai新星计划_抖音前沿_7698143523928853794\\frames\\k09_03m54s.jpg"
+    },
+    {
+      "idx": 10,
+      "t": 264.0,
+      "ts": "04:24",
+      "file": "C:\\Users\\cronu\\Documents\\Workspace\\vidsum_out\\vibe游戏大赏_纯AI制作3D动作游戏_ai新星计划_抖音前沿_7698143523928853794\\frames\\k10_04m24s.jpg"
+    }
+  ],
+  "contact_sheet": "C:\\Users\\cronu\\Documents\\Workspace\\vidsum_out\\vibe游戏大赏_纯AI制作3D动作游戏_ai新星计划_抖音前沿_7698143523928853794\\contact_sheet.jpg",
+  "audio_chunks": [
+    {
+      "idx": 1,
+      "t0": 0.0,
+      "t1": 264.64,
+      "ts0": "00:00",
+      "ts1": "04:25",
+      "file": "C:\\Users\\cronu\\Documents\\Workspace\\vidsum_out\\vibe游戏大赏_纯AI制作3D动作游戏_ai新星计划_抖音前沿_7698143523928853794\\audio\\audio.mp3",
+      "bytes": 2116716
+    }
+  ],
+  "transcript": null
+}

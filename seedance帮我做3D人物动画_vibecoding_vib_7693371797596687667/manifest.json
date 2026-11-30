@@ -1,0 +1,95 @@
+{
+  "url": "https://www.douyin.com/video/7693371797596687667",
+  "platform": "抖音",
+  "kind": "video",
+  "title": "seedance帮我做3D人物动画 #vibecoding #vibe知识大赏 #AI游戏  #blender #动作游戏",
+  "author": "像素小宝",
+  "description": "seedance帮我做3D人物动画 #vibecoding #vibe知识大赏 #AI游戏  #blender #动作游戏",
+  "music": "@像素小宝创作的原声",
+  "stats": {
+    "digg": 1226,
+    "collect": 650,
+    "comment": 66,
+    "share": 165
+  },
+  "duration": 246.5,
+  "duration_h": "04:07",
+  "size": "1920x1080",
+  "video": "C:\\Users\\cronu\\Documents\\Workspace\\vidsum_out\\seedance帮我做3D人物动画_vibecoding_vib_7693371797596687667\\source.mp4",
+  "workdir": "C:\\Users\\cronu\\Documents\\Workspace\\vidsum_out\\seedance帮我做3D人物动画_vibecoding_vib_7693371797596687667",
+  "frames": [
+    {
+      "idx": 1,
+      "t": 0.0,
+      "ts": "00:00",
+      "file": "C:\\Users\\cronu\\Documents\\Workspace\\vidsum_out\\seedance帮我做3D人物动画_vibecoding_vib_7693371797596687667\\frames\\k01_00m00s.jpg"
+    },
+    {
+      "idx": 2,
+      "t": 86.0,
+      "ts": "01:26",
+      "file": "C:\\Users\\cronu\\Documents\\Workspace\\vidsum_out\\seedance帮我做3D人物动画_vibecoding_vib_7693371797596687667\\frames\\k02_01m26s.jpg"
+    },
+    {
+      "idx": 3,
+      "t": 124.0,
+      "ts": "02:04",
+      "file": "C:\\Users\\cronu\\Documents\\Workspace\\vidsum_out\\seedance帮我做3D人物动画_vibecoding_vib_7693371797596687667\\frames\\k03_02m04s.jpg"
+    },
+    {
+      "idx": 4,
+      "t": 127.0,
+      "ts": "02:07",
+      "file": "C:\\Users\\cronu\\Documents\\Workspace\\vidsum_out\\seedance帮我做3D人物动画_vibecoding_vib_7693371797596687667\\frames\\k04_02m07s.jpg"
+    },
+    {
+      "idx": 5,
+      "t": 129.0,
+      "ts": "02:09",
+      "file": "C:\\Users\\cronu\\Documents\\Workspace\\vidsum_out\\seedance帮我做3D人物动画_vibecoding_vib_7693371797596687667\\frames\\k05_02m09s.jpg"
+    },
+    {
+      "idx": 6,
+      "t": 151.0,
+      "ts": "02:31",
+      "file": "C:\\Users\\cronu\\Documents\\Workspace\\vidsum_out\\seedance帮我做3D人物动画_vibecoding_vib_7693371797596687667\\frames\\k06_02m31s.jpg"
+    },
+    {
+      "idx": 7,
+      "t": 196.0,
+      "ts": "03:16",
+      "file": "C:\\Users\\cronu\\Documents\\Workspace\\vidsum_out\\seedance帮我做3D人物动画_vibecoding_vib_7693371797596687667\\frames\\k07_03m16s.jpg"
+    },
+    {
+      "idx": 8,
+      "t": 213.0,
+      "ts": "03:33",
+      "file": "C:\\Users\\cronu\\Documents\\Workspace\\vidsum_out\\seedance帮我做3D人物动画_vibecoding_vib_7693371797596687667\\frames\\k08_03m33s.jpg"
+    },
+    {
+      "idx": 9,
+      "t": 215.0,
+      "ts": "03:35",
+      "file": "C:\\Users\\cronu\\Documents\\Workspace\\vidsum_out\\seedance帮我做3D人物动画_vibecoding_vib_7693371797596687667\\frames\\k09_03m35s.jpg"
+    },
+    {
+      "idx": 10,
+      "t": 245.0,
+      "ts": "04:05",
+      "file": "C:\\Users\\cronu\\Documents\\Workspace\\vidsum_out\\seedance帮我做3D人物动画_vibecoding_vib_7693371797596687667\\frames\\k10_04m05s.jpg"
+    }
+  ],
+  "contact_sheet": "C:\\Users\\cronu\\Documents\\Workspace\\vidsum_out\\seedance帮我做3D人物动画_vibecoding_vib_7693371797596687667\\contact_sheet.jpg",
+  "audio_chunks": [
+    {
+      "idx": 1,
+      "t0": 0.0,
+      "t1": 246.5,
+      "ts0": "00:00",
+      "ts1": "04:07",
+      "file": "C:\\Users\\cronu\\Documents\\Workspace\\vidsum_out\\seedance帮我做3D人物动画_vibecoding_vib_7693371797596687667\\audio\\audio.mp3",
+      "bytes": 1971564
+    }
+  ],
+  "transcript": null
+}

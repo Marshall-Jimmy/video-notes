@@ -1,0 +1,95 @@
+{
+  "url": "https://www.douyin.com/video/7692768812944428303",
+  "platform": "抖音",
+  "kind": "video",
+  "title": "vibe知识大赏|纯聊天用blender和虚幻5制作3D角色 #vibe知识大赏 #ai新星计划 #blender #虚幻5 #AI游戏 ",
+  "author": "像素小宝",
+  "description": "vibe知识大赏|纯聊天用blender和虚幻5制作3D角色 #vibe知识大赏 #ai新星计划 #blender #虚幻5 #AI游戏 \n视频制作：claude\n工程工作：codex claude tripe3D",
+  "music": "@像素小宝创作的原声",
+  "stats": {
+    "digg": 3666,
+    "collect": 2670,
+    "comment": 114,
+    "share": 457
+  },
+  "duration": 279.9,
+  "duration_h": "04:40",
+  "size": "1920x1080",
+  "video": "C:\\Users\\cronu\\Documents\\Workspace\\vidsum_out\\vibe知识大赏_纯聊天用blender和虚幻5制作3D角色_v_7692768812944428303\\source.mp4",
+  "workdir": "C:\\Users\\cronu\\Documents\\Workspace\\vidsum_out\\vibe知识大赏_纯聊天用blender和虚幻5制作3D角色_v_7692768812944428303",
+  "frames": [
+    {
+      "idx": 1,
+      "t": 1.0,
+      "ts": "00:01",
+      "file": "C:\\Users\\cronu\\Documents\\Workspace\\vidsum_out\\vibe知识大赏_纯聊天用blender和虚幻5制作3D角色_v_7692768812944428303\\frames\\k01_00m01s.jpg"
+    },
+    {
+      "idx": 2,
+      "t": 55.0,
+      "ts": "00:55",
+      "file": "C:\\Users\\cronu\\Documents\\Workspace\\vidsum_out\\vibe知识大赏_纯聊天用blender和虚幻5制作3D角色_v_7692768812944428303\\frames\\k02_00m55s.jpg"
+    },
+    {
+      "idx": 3,
+      "t": 97.0,
+      "ts": "01:37",
+      "file": "C:\\Users\\cronu\\Documents\\Workspace\\vidsum_out\\vibe知识大赏_纯聊天用blender和虚幻5制作3D角色_v_7692768812944428303\\frames\\k03_01m37s.jpg"
+    },
+    {
+      "idx": 4,
+      "t": 120.0,
+      "ts": "02:00",
+      "file": "C:\\Users\\cronu\\Documents\\Workspace\\vidsum_out\\vibe知识大赏_纯聊天用blender和虚幻5制作3D角色_v_7692768812944428303\\frames\\k04_02m00s.jpg"
+    },
+    {
+      "idx": 5,
+      "t": 177.0,
+      "ts": "02:57",
+      "file": "C:\\Users\\cronu\\Documents\\Workspace\\vidsum_out\\vibe知识大赏_纯聊天用blender和虚幻5制作3D角色_v_7692768812944428303\\frames\\k05_02m57s.jpg"
+    },
+    {
+      "idx": 6,
+      "t": 184.0,
+      "ts": "03:04",
+      "file": "C:\\Users\\cronu\\Documents\\Workspace\\vidsum_out\\vibe知识大赏_纯聊天用blender和虚幻5制作3D角色_v_7692768812944428303\\frames\\k06_03m04s.jpg"
+    },
+    {
+      "idx": 7,
+      "t": 228.0,
+      "ts": "03:48",
+      "file": "C:\\Users\\cronu\\Documents\\Workspace\\vidsum_out\\vibe知识大赏_纯聊天用blender和虚幻5制作3D角色_v_7692768812944428303\\frames\\k07_03m48s.jpg"
+    },
+    {
+      "idx": 8,
+      "t": 259.0,
+      "ts": "04:19",
+      "file": "C:\\Users\\cronu\\Documents\\Workspace\\vidsum_out\\vibe知识大赏_纯聊天用blender和虚幻5制作3D角色_v_7692768812944428303\\frames\\k08_04m19s.jpg"
+    },
+    {
+      "idx": 9,
+      "t": 267.0,
+      "ts": "04:27",
+      "file": "C:\\Users\\cronu\\Documents\\Workspace\\vidsum_out\\vibe知识大赏_纯聊天用blender和虚幻5制作3D角色_v_7692768812944428303\\frames\\k09_04m27s.jpg"
+    },
+    {
+      "idx": 10,
+      "t": 276.0,
+      "ts": "04:36",
+      "file": "C:\\Users\\cronu\\Documents\\Workspace\\vidsum_out\\vibe知识大赏_纯聊天用blender和虚幻5制作3D角色_v_7692768812944428303\\frames\\k10_04m36s.jpg"
+    }
+  ],
+  "contact_sheet": "C:\\Users\\cronu\\Documents\\Workspace\\vidsum_out\\vibe知识大赏_纯聊天用blender和虚幻5制作3D角色_v_7692768812944428303\\contact_sheet.jpg",
+  "audio_chunks": [
+    {
+      "idx": 1,
+      "t0": 0.0,
+      "t1": 279.9,
+      "ts0": "00:00",
+      "ts1": "04:40",
+      "file": "C:\\Users\\cronu\\Documents\\Workspace\\vidsum_out\\vibe知识大赏_纯聊天用blender和虚幻5制作3D角色_v_7692768812944428303\\audio\\audio.mp3",
+      "bytes": 2238540
+    }
+  ],
+  "transcript": null
+}

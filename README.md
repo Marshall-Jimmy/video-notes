@@ -38,12 +38,19 @@
 | 03 | [今天继续驯服 AI（PageKit）](今天继续驯服AI_Godot_游戏开发_五星地牢_uik_7703573494676899008/summary.md) | babyunko | 03:18 | Godot 太自由 → AI 每个页面写一套动画；用 UIKit 式转场协议把动画收进一个类 |
 | 08 | [拒绝生硬过渡：画出完美的像素渐变](拒绝生硬过渡！一招教你画出完美的像素渐变_游戏_游戏开发_独立游_7649641269047708934/summary.md) | 画生 | 00:31 | 像素画不要平滑渐变，用抖色：中间密、两侧疏，靠"点的密度"造中间色 |
 | 09 | [在 Godot 里做"死亡细胞"风格的像素三渲二](在Godot中实现“死亡细胞”风格的像素三渲二_插件地址：_gi_7629651285154762019/summary.md) | 游画大叔 | 04:50 | 3D 模型 + SubViewport + 一次 nearest 降采样 + 批量抽帧 = 像素动画 |
+| 25 | [格挡机制拆解：只狼 vs 影之刃零](vibe知识大赏_拆解两大动作游戏的基础格挡机制_vibe知识大_7705248033784532262/summary.md) | 像素小宝 | 06:48 | 判定分完美/普通两层；影之刃零弹开后送 300ms 承接、只狼弹开即关窗口，窗口长度就是两种手感 |
+| 26 | [格挡特效：十层叠出一次撞击](vibe知识大赏_游戏里的格挡特效是怎么做的？含自制工具_vib_7709461834763341110/summary.md) | 像素小宝 | 03:35 | 星芒定爆点、细光顺两刀交叉方向劈出、焦点光源照亮刀与地，再补火花/黑烟/铁片/热浪 |
+| 27 | [刀光是怎么做出来的](vibe知识大赏_游戏里的刀光是怎么做的？含自制工具_vibe知_7707140973536529702/summary.md) | 像素小宝 | 03:23 | 扇形只是载体：形状定轮廓、斑驳顺着刀流啃边、高光单独一层、消散从尾巴烂掉 |
+| 28 | [一段视频怎么变成游戏出招](vibe知识大赏_一段视频怎么就变成游戏出招了？_vibe知识大_7701153820004420907/summary.md) | 像素小宝 | 04:26 | 动捕只管身体，武器用「10 帧摆位 → 5 帧核对 → 2 帧收口」把误差从 36.9° 压到 2.3° |
+| 29 | [不花 token 的视频动补](不消耗大语言TOKEN实现视频动补_AI新星计划_抖音前沿科技首_7699417077941144851/summary.md) | 像素小宝 | 02:30 | 本地训一次 DINOv2（39:52），让生成视频逐帧回归关节位置，10 分钟拟合出带武器的骨骼 |
+| 34 | [纯聊天用 Blender + UE5 做 3D 角色](vibe知识大赏_纯聊天用blender和虚幻5制作3D角色_v_7692768812944428303/summary.md) | 像素小宝 | 04:40 | 出图→Tripo 智能网格→Blender 全对话组装→UE5 种毛绑权重；最难的是衣服的双层权重 |
 
 ### 视觉参考
 
 | # | 视频 | 作者 | 时长 | 一句话 |
 |---|---|---|---|---|
 | 11 | [Fable 5.2 的油彩极光](Fable_5.2_渲了片油彩极光，提着灯就能走进去_整片夜空都_7706862109681847552/summary.md) | 阿提笔记 | 00:18 | 全场景厚油彩笔触、极光约 4 万笔刷、笔触钉在几何上随视差动；一盏提灯把人从雪松林牵到小屋门口，推门进室内。**这条带原片** |
+| 32 | [纯 AI 制作 3D 动作游戏](vibe游戏大赏_纯AI制作3D动作游戏_ai新星计划_抖音前沿_7698143523928853794/summary.md) | 像素小宝 | 04:25 | 同一座中式祠堂的 2D 版与 3D 版对照，全程没碰 UE5 / Blender，一场潮祭人偶 Boss 战实机 |
 
 ### 方法论与 AI 协作
 
@@ -53,12 +60,19 @@
 | 05 | [AI 做的场景为什么一眼假？](AI_做的场景为什么一眼假？_上期讲了_AI_怎么从零搭出一个游_7710984439119340518/summary.md) | 糯米鱼丸（Ai版） | 06:36 | 「假」是四个问题：东西太少、太新、摆得太整齐、光没来源 |
 | 06 | [AI 游戏美术：风格 ≠ 画风](AI游戏美术-风格≠画风：游戏的美术风格怎么确定？_美术风格不等_7695768004130344202/summary.md) | 野路子游戏车间 | 04:48 | 美术风格 = 题材元素 × 感受调性 × 表现技法，「画风」只住在第三层 |
 | 07 | [4 招抢救 AI 半成品](4招教你抢救AI半成品！零基础可照抄！_AI_给的半成品总差点意_7709727096804887846/summary.md) | tp 制造好游戏 | 03:51 | 先定位哪块不满意 → 让 AI 反问 → 说清喜恶并沉淀 taste 文档 → 多 AI 交叉验收 |
+| 30 | [最强的大模型能把 K 帧做到什么程度](vibe知识大赏_最强的大模型能把K帧做到什么程度？_vibe知_7696575858814749967/summary.md) | 像素小宝 | 03:24 | Codex 逐帧贴轮廓烧掉两周和 20× 额度，Claude 改读关节轨迹整段拟合，零手 K 做出猫的走跑 |
+| 31 | [用 AI 200 天做一个 3D 场景](vibe游戏大赏_用AI200天制作一个3D场景_vibe知识大_7700025435245038911/summary.md) | 像素小宝 | 05:34 | 一句话生成的主体 40 分钟可走，剩下 199 天都在把代码模型换成实拍细节与 AI 贴图 |
+| 33 | [Seedance 帮我把 Boss 动起来](seedance帮我做3D人物动画_vibecoding_vib_7693371797596687667/summary.md) | 像素小宝 | 04:07 | 3 张关键 Pose 让 Seedance 演 15 秒，再交给 Opus / Astra 重定向成骨骼；2.5 版会偷偷拉近镜头 |
+| 35 | [三个月后对 AI 做帧动画的总结](vibecoding大赏_三个月后对AI做帧动画的总结_vibe_7669549214266936617/summary.md) | 像素小宝 | 06:30 | 细节是负债：先缩到游戏尺寸做减法，参考要像同一台固定机位，超框的武器用 frametuner 补帧 |
 
 ### 音乐与体验拆解
 
 | # | 视频 | 作者 | 时长 | 一句话 |
 |---|---|---|---|---|
 | 10 | [为什么小丑牌的音乐停不下来](为什么小丑牌的音乐停不下来_音乐_科普_小丑牌_vibecodi_7702320718889856107/summary.md) | Casoline | 01:16 | 主题曲是 7/4、分成 2+3+2，比两小节 4/4 **少一拍**，所以每圈都在你以为要落地时被推进下一圈 |
+| 36 | [大语言模型生成音乐为何如此难听](vibe知识大赏_大语言模型生成音乐为何如此难听？_vibe知识_7693653387555949851/summary.md) | 像素小宝 | 04:12 | LLM 只吐文字、听不见声音，代码合成只剩正弦和噪声；解法是 AI 写谱、42 种 CC0 真乐器采样发声 |
+| 37 | [Claude 和 Codex 怎么写歌](vibe知识大赏_claude和codex分别是如何写歌的？_v_7694291403769171250/summary.md) | 像素小宝 | 04:42 | 同一首原曲：Codex 铺底加鼓，Claude 先扒谱再拆成单音符重拼；人声 54 个音自录 10 分钟 |
+| 38 | [用 AI 生成游戏音效](vibe游戏大赏_用AI生成游戏音效_vibe游戏大赏_ai新星_7698599857560243482/summary.md) | 像素小宝 | 03:37 | 单层音效靠豆包 Seed Audio 逐条磨再对齐动作帧；过场拿无声成片当参考视频重生成，画面不变只加声音 |
 
 
 ### 世界观盘点
@@ -116,6 +130,27 @@
 - [22 · 核类美学八种](https://marshall-jimmy.github.io/video-notes/这些艺术风格你都认识吗_核类美学_·_Core_Aestheti_7708005846505391013/report.html)
 - [23 · 朋克八种](https://marshall-jimmy.github.io/video-notes/这些艺术风格你都认识吗_1._原子朋克_—_Atompunk_7708405234318246778/report.html)
 - [24 · 幻想视觉美学八种](https://marshall-jimmy.github.io/video-notes/这些艺术风格你认识吗_1._Dark_Art_Deco｜暗黑装饰_7710471301564020721/report.html)
+
+### 像素小宝 · AI 做游戏（25~38）
+
+同一位作者（抖音 [@像素小宝](https://www.douyin.com/user/MS4wLjABAAAAOdrhQeUfOPjUH3PIw5VJr9uVx5A_qDLfGj8GEW7biqs)）的 14 期教学，
+主线是「**用 AI 把动作游戏从零做出来**」：先拆解只狼 / 影之刃零的手感数值，再一路做格挡特效、刀光、动捕转动画、3D 场景与角色，最后连配乐和音效都自己生成。
+每期都按口播 + 关键帧整理，数字与参数原样保留。
+
+- [25 · 格挡机制拆解](https://marshall-jimmy.github.io/video-notes/vibe知识大赏_拆解两大动作游戏的基础格挡机制_vibe知识大_7705248033784532262/report.html)
+- [26 · 格挡特效](https://marshall-jimmy.github.io/video-notes/vibe知识大赏_游戏里的格挡特效是怎么做的？含自制工具_vib_7709461834763341110/report.html)
+- [27 · 刀光](https://marshall-jimmy.github.io/video-notes/vibe知识大赏_游戏里的刀光是怎么做的？含自制工具_vibe知_7707140973536529702/report.html)
+- [28 · 视频变出招](https://marshall-jimmy.github.io/video-notes/vibe知识大赏_一段视频怎么就变成游戏出招了？_vibe知识大_7701153820004420907/report.html)
+- [29 · 不花 token 的动补](https://marshall-jimmy.github.io/video-notes/不消耗大语言TOKEN实现视频动补_AI新星计划_抖音前沿科技首_7699417077941144851/report.html)
+- [30 · 大模型 K 帧](https://marshall-jimmy.github.io/video-notes/vibe知识大赏_最强的大模型能把K帧做到什么程度？_vibe知_7696575858814749967/report.html)
+- [31 · 200 天的 3D 场景](https://marshall-jimmy.github.io/video-notes/vibe游戏大赏_用AI200天制作一个3D场景_vibe知识大_7700025435245038911/report.html)
+- [32 · 纯 AI 的 Boss 战](https://marshall-jimmy.github.io/video-notes/vibe游戏大赏_纯AI制作3D动作游戏_ai新星计划_抖音前沿_7698143523928853794/report.html)
+- [33 · Seedance 做动画](https://marshall-jimmy.github.io/video-notes/seedance帮我做3D人物动画_vibecoding_vib_7693371797596687667/report.html)
+- [34 · 纯聊天做 3D 角色](https://marshall-jimmy.github.io/video-notes/vibe知识大赏_纯聊天用blender和虚幻5制作3D角色_v_7692768812944428303/report.html)
+- [35 · AI 帧动画总结](https://marshall-jimmy.github.io/video-notes/vibecoding大赏_三个月后对AI做帧动画的总结_vibe_7669549214266936617/report.html)
+- [36 · 模型音乐为什么难听](https://marshall-jimmy.github.io/video-notes/vibe知识大赏_大语言模型生成音乐为何如此难听？_vibe知识_7693653387555949851/report.html)
+- [37 · Claude 与 Codex 写歌](https://marshall-jimmy.github.io/video-notes/vibe知识大赏_claude和codex分别是如何写歌的？_v_7694291403769171250/report.html)
+- [38 · AI 生成音效](https://marshall-jimmy.github.io/video-notes/vibe游戏大赏_用AI生成游戏音效_vibe游戏大赏_ai新星_7698599857560243482/report.html)
 
 > GitHub 的仓库文件页不会渲染 HTML，所以报告走 GitHub Pages 发布；`summary.md` 在仓库里点开就是排好版的。
 

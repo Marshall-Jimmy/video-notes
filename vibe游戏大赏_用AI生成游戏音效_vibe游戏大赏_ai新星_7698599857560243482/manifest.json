@@ -1,0 +1,95 @@
+{
+  "url": "https://www.douyin.com/video/7698599857560243482",
+  "platform": "抖音",
+  "kind": "video",
+  "title": "vibe游戏大赏|用AI生成游戏音效 #vibe游戏大赏 #ai新星计划 #vibe知识大赏 #游戏音效 #抖音前沿科技首发计划",
+  "author": "像素小宝",
+  "description": "vibe游戏大赏|用AI生成游戏音效 #vibe游戏大赏 #ai新星计划 #vibe知识大赏 #游戏音效 #抖音前沿科技首发计划",
+  "music": "@像素小宝创作的原声",
+  "stats": {
+    "digg": 549,
+    "collect": 445,
+    "comment": 65,
+    "share": 130
+  },
+  "duration": 217.46,
+  "duration_h": "03:37",
+  "size": "1920x1080",
+  "video": "C:\\Users\\cronu\\Documents\\Workspace\\vidsum_out\\vibe游戏大赏_用AI生成游戏音效_vibe游戏大赏_ai新星_7698599857560243482\\source.mp4",
+  "workdir": "C:\\Users\\cronu\\Documents\\Workspace\\vidsum_out\\vibe游戏大赏_用AI生成游戏音效_vibe游戏大赏_ai新星_7698599857560243482",
+  "frames": [
+    {
+      "idx": 1,
+      "t": 0.0,
+      "ts": "00:00",
+      "file": "C:\\Users\\cronu\\Documents\\Workspace\\vidsum_out\\vibe游戏大赏_用AI生成游戏音效_vibe游戏大赏_ai新星_7698599857560243482\\frames\\k01_00m00s.jpg"
+    },
+    {
+      "idx": 2,
+      "t": 29.0,
+      "ts": "00:29",
+      "file": "C:\\Users\\cronu\\Documents\\Workspace\\vidsum_out\\vibe游戏大赏_用AI生成游戏音效_vibe游戏大赏_ai新星_7698599857560243482\\frames\\k02_00m29s.jpg"
+    },
+    {
+      "idx": 3,
+      "t": 42.0,
+      "ts": "00:42",
+      "file": "C:\\Users\\cronu\\Documents\\Workspace\\vidsum_out\\vibe游戏大赏_用AI生成游戏音效_vibe游戏大赏_ai新星_7698599857560243482\\frames\\k03_00m42s.jpg"
+    },
+    {
+      "idx": 4,
+      "t": 69.0,
+      "ts": "01:09",
+      "file": "C:\\Users\\cronu\\Documents\\Workspace\\vidsum_out\\vibe游戏大赏_用AI生成游戏音效_vibe游戏大赏_ai新星_7698599857560243482\\frames\\k04_01m09s.jpg"
+    },
+    {
+      "idx": 5,
+      "t": 115.0,
+      "ts": "01:55",
+      "file": "C:\\Users\\cronu\\Documents\\Workspace\\vidsum_out\\vibe游戏大赏_用AI生成游戏音效_vibe游戏大赏_ai新星_7698599857560243482\\frames\\k05_01m55s.jpg"
+    },
+    {
+      "idx": 6,
+      "t": 128.0,
+      "ts": "02:08",
+      "file": "C:\\Users\\cronu\\Documents\\Workspace\\vidsum_out\\vibe游戏大赏_用AI生成游戏音效_vibe游戏大赏_ai新星_7698599857560243482\\frames\\k06_02m08s.jpg"
+    },
+    {
+      "idx": 7,
+      "t": 143.0,
+      "ts": "02:23",
+      "file": "C:\\Users\\cronu\\Documents\\Workspace\\vidsum_out\\vibe游戏大赏_用AI生成游戏音效_vibe游戏大赏_ai新星_7698599857560243482\\frames\\k07_02m23s.jpg"
+    },
+    {
+      "idx": 8,
+      "t": 149.0,
+      "ts": "02:29",
+      "file": "C:\\Users\\cronu\\Documents\\Workspace\\vidsum_out\\vibe游戏大赏_用AI生成游戏音效_vibe游戏大赏_ai新星_7698599857560243482\\frames\\k08_02m29s.jpg"
+    },
+    {
+      "idx": 9,
+      "t": 213.0,
+      "ts": "03:33",
+      "file": "C:\\Users\\cronu\\Documents\\Workspace\\vidsum_out\\vibe游戏大赏_用AI生成游戏音效_vibe游戏大赏_ai新星_7698599857560243482\\frames\\k09_03m33s.jpg"
+    },
+    {
+      "idx": 10,
+      "t": 217.0,
+      "ts": "03:37",
+      "file": "C:\\Users\\cronu\\Documents\\Workspace\\vidsum_out\\vibe游戏大赏_用AI生成游戏音效_vibe游戏大赏_ai新星_7698599857560243482\\frames\\k10_03m37s.jpg"
+    }
+  ],
+  "contact_sheet": "C:\\Users\\cronu\\Documents\\Workspace\\vidsum_out\\vibe游戏大赏_用AI生成游戏音效_vibe游戏大赏_ai新星_7698599857560243482\\contact_sheet.jpg",
+  "audio_chunks": [
+    {
+      "idx": 1,
+      "t0": 0.0,
+      "t1": 217.46,
+      "ts0": "00:00",
+      "ts1": "03:37",
+      "file": "C:\\Users\\cronu\\Documents\\Workspace\\vidsum_out\\vibe游戏大赏_用AI生成游戏音效_vibe游戏大赏_ai新星_7698599857560243482\\audio\\audio.mp3",
+      "bytes": 1739148
+    }
+  ],
+  "transcript": null
+}
