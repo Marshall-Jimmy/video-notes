@@ -199,8 +199,12 @@ python tools/gh_push.py --dry-run  # 只看差异不动手
 ```
 
 `tools/gh_push.py` 的做法：把本地 HEAD 的每个文件按 git 对象库里的内容（LF 归一化后）
-做成 blob → 建 tree → 以**远端当前 main 为父**建 commit → 移动分支指针。
-远端 tree 与本地一致时会直接跳过，不会产生空提交。
+做成 blob → **按目录分层建 tree** → 以**远端当前 main 为父**建 commit → 移动分支指针。
+远端 tree 与本地一致时会直接跳过，不会产生空提交；已存在且 sha 相同的 blob 也会跳过上传。
+
+⚠️ **一次 POST 几百个条目的 tree 会被 GitHub 判 422**（`input was too large to process`）。
+24 期那次 408 个文件就踩到了，所以脚本改成「每个顶层目录建一棵子树，再拼根树」。
+另外全量重传 34MB 大约要 6~10 分钟（代理很慢），中途别 Ctrl-C，脚本对 5xx 有重试。
 
 ⚠️ 由此带来的**历史分歧**：远端有两个提交（`chore: 初始化仓库` 引导提交 + 内容提交），
 本地只有一个。内容（tree）完全一致，但祖先不同。所以**在能正常访问 github.com 的机器上

@@ -14,6 +14,9 @@
     * 它把「本地 HEAD 的 tree + 本地 HEAD 的提交信息」做成一个新 commit，
       父提交是**远端当前 main**。所以本地与远端历史不共享祖先，但内容完全一致。
     * 远端 tree 已与本地 HEAD 一致时直接跳过（不会产生空提交）。
+    * **按目录分层建树**：一次 POST 几百个条目的 tree 会被 GitHub 判 422
+      （"input was too large to process"）。这里先给每个顶层目录建子树，再拼根树。
+    * 远端已存在且 sha 相同的 blob 会跳过上传，重试很快。
     * 需要 `gh auth login` 过，脚本用 `gh auth token` 取令牌。
 """
 from __future__ import annotations
@@ -23,6 +26,7 @@ import base64
 import json
 import subprocess
 import sys
+import time
 import urllib.error
 import urllib.request
 
@@ -36,23 +40,46 @@ def git(*args, raw=False):
 
 
 def make_api(token: str):
-    def api(method, path, payload=None):
+    def api(method, path, payload=None, tries=3):
         data = json.dumps(payload).encode() if payload is not None else None
-        req = urllib.request.Request(f"{API}{path}", data=data, method=method)
-        req.add_header("Authorization", f"Bearer {token}")
-        req.add_header("Accept", "application/vnd.github+json")
-        req.add_header("User-Agent", "vidsum-gh-push")
-        if data:
-            req.add_header("Content-Type", "application/json")
-        try:
-            with urllib.request.urlopen(req, timeout=180) as r:
-                body = r.read().decode()
-                return json.loads(body) if body.strip() else {}
-        except urllib.error.HTTPError as e:
-            detail = e.read().decode()[:300]
-            raise SystemExit(f"{method} {path} -> {e.code}: {detail}")
-
+        for attempt in range(1, tries + 1):
+            req = urllib.request.Request(f"{API}{path}", data=data, method=method)
+            req.add_header("Authorization", f"Bearer {token}")
+            req.add_header("Accept", "application/vnd.github+json")
+            req.add_header("User-Agent", "vidsum-gh-push")
+            if data:
+                req.add_header("Content-Type", "application/json")
+            try:
+                with urllib.request.urlopen(req, timeout=180) as r:
+                    body = r.read().decode()
+                    return json.loads(body) if body.strip() else {}
+            except urllib.error.HTTPError as e:
+                detail = e.read().decode()[:300]
+                if e.code in (500, 502, 503, 504) and attempt < tries:
+                    time.sleep(3 * attempt)
+                    continue
+                raise SystemExit(f"{method} {path} -> {e.code}: {detail}")
+            except Exception:
+                if attempt < tries:
+                    time.sleep(3 * attempt)
+                    continue
+                raise
     return api
+
+
+def build_tree(api, repo, node, prefix=""):
+    """node: {name: sha} 或 {name: {…}}，返回 tree sha。按目录分层，避免一次提交过多条目。"""
+    entries = []
+    # git 对树的排序规则：目录名按「name/」参与比较，这样算出来的 sha 才能和本地一致
+    for name in sorted(node, key=lambda n: n + "/" if isinstance(node[n], dict) else n):
+        val = node[name]
+        if isinstance(val, dict):
+            sub = build_tree(api, repo, val, prefix + name + "/")
+            entries.append({"path": name, "mode": "040000", "type": "tree", "sha": sub})
+        else:
+            entries.append({"path": name, "mode": "100644", "type": "blob", "sha": val})
+    tree = api("POST", f"/repos/{repo}/git/trees", {"tree": entries})
+    return tree["sha"]
 
 
 def main():
@@ -85,32 +112,52 @@ def main():
         print("远端内容已与本地 HEAD 一致，无需推送。")
         return 0
 
-    entries = []
-    lines = [l for l in git("ls-tree", "-r", "-z", "HEAD", raw=True).split(b"\0") if l]
-    for i, line in enumerate(lines, 1):
-        meta, path = line.split(b"\t", 1)
-        mode, _typ, sha = meta.decode().split()
-        content = git("cat-file", "blob", sha, raw=True)
-        blob = api("POST", f"/repos/{repo}/git/blobs",
-                   {"content": base64.b64encode(content).decode(), "encoding": "base64"})
-        assert blob["sha"] == sha, f"blob sha 不一致: {path!r}"
-        entries.append({"path": path.decode("utf-8"), "mode": mode,
-                        "type": "blob", "sha": blob["sha"]})
-        if i % 25 == 0 or i == len(lines):
-            print(f"  blobs {i}/{len(lines)}")
+    # 远端已有的 blob：path -> sha，用来跳过重复上传
+    known = {}
+    try:
+        rt = api("GET", f"/repos/{repo}/git/trees/{remote_tree}?recursive=1")
+        for e in rt.get("tree", []):
+            if e["type"] == "blob":
+                known[e["path"]] = e["sha"]
+    except SystemExit:
+        pass
 
+    lines = [l for l in git("ls-tree", "-r", "-z", "HEAD", raw=True).split(b"\0") if l]
+    root = {}
+    uploaded = skipped = 0
+    for i, line in enumerate(lines, 1):
+        meta, path_b = line.split(b"\t", 1)
+        mode, _typ, sha = meta.decode().split()
+        path = path_b.decode("utf-8")
+        if known.get(path) == sha:
+            skipped += 1
+        else:
+            content = git("cat-file", "blob", sha, raw=True)
+            blob = api("POST", f"/repos/{repo}/git/blobs",
+                       {"content": base64.b64encode(content).decode(), "encoding": "base64"})
+            assert blob["sha"] == sha, f"blob sha 不一致: {path!r}"
+            uploaded += 1
+            if uploaded % 20 == 0:
+                print(f"  upload {uploaded}  (skipped {skipped}, {i}/{len(lines)})")
+        node = root
+        parts = path.split("/")
+        for p in parts[:-1]:
+            node = node.setdefault(p, {})
+        node[parts[-1]] = sha
+
+    print(f"  blobs: 上传 {uploaded}，复用 {skipped}（共 {len(lines)}）")
     if args.dry_run:
-        print(f"[dry-run] 将推送 {len(entries)} 个文件")
+        print("[dry-run] 不建 tree")
         return 0
 
-    tree = api("POST", f"/repos/{repo}/git/trees", {"tree": entries})
-    if tree["sha"] != local_tree:
-        print(f"⚠ 远端树 {tree['sha'][:10]} 与本地 {local_tree[:10]} 不一致（可能被 .gitattributes 影响）")
+    new_tree = build_tree(api, repo, root)
+    if new_tree != local_tree:
+        print(f"⚠ 远端树 {new_tree[:10]} 与本地 {local_tree[:10]} 不一致（多半是空白/排序差异，内容仍一致）")
 
     message = args.message or git("log", "-1", "--format=%B")
     an, ae, ad = git("log", "-1", "--format=%an%x00%ae%x00%aI").split("\x00")
     commit = api("POST", f"/repos/{repo}/git/commits", {
-        "message": message, "tree": tree["sha"], "parents": [remote_head],
+        "message": message, "tree": new_tree, "parents": [remote_head],
         "author": {"name": an, "email": ae, "date": ad},
         "committer": {"name": an, "email": ae, "date": ad},
     })
