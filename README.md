@@ -44,6 +44,7 @@
 | 28 | [一段视频怎么变成游戏出招](vibe知识大赏_一段视频怎么就变成游戏出招了？_vibe知识大_7701153820004420907/summary.md) | 像素小宝 | 04:26 | 动捕只管身体，武器用「10 帧摆位 → 5 帧核对 → 2 帧收口」把误差从 36.9° 压到 2.3° |
 | 29 | [不花 token 的视频动补](不消耗大语言TOKEN实现视频动补_AI新星计划_抖音前沿科技首_7699417077941144851/summary.md) | 像素小宝 | 02:30 | 本地训一次 DINOv2（39:52），让生成视频逐帧回归关节位置，10 分钟拟合出带武器的骨骼 |
 | 34 | [纯聊天用 Blender + UE5 做 3D 角色](vibe知识大赏_纯聊天用blender和虚幻5制作3D角色_v_7692768812944428303/summary.md) | 像素小宝 | 04:40 | 出图→Tripo 智能网格→Blender 全对话组装→UE5 种毛绑权重；最难的是衣服的双层权重 |
+| 39 | [《丝之歌》的图形技术拆解](《空洞骑士_丝之歌》的图形技术到底有多强？来听深度拆解!_BV1WGYv6oEyC/summary.md) | 游戏设计哈基米 | 28:25 | 背景只有 640×360、视差靠透视相机、后处理一半是精灵图假扮；色带的元凶在辉光贴图，正解是透明着色器里一行 IGN |
 
 ### 视觉参考
 
@@ -151,6 +152,7 @@
 - [36 · 模型音乐为什么难听](https://marshall-jimmy.github.io/video-notes/vibe知识大赏_大语言模型生成音乐为何如此难听？_vibe知识_7693653387555949851/report.html)
 - [37 · Claude 与 Codex 写歌](https://marshall-jimmy.github.io/video-notes/vibe知识大赏_claude和codex分别是如何写歌的？_v_7694291403769171250/report.html)
 - [38 · AI 生成音效](https://marshall-jimmy.github.io/video-notes/vibe游戏大赏_用AI生成游戏音效_vibe游戏大赏_ai新星_7698599857560243482/report.html)
+- [39 · 丝之歌的图形技术](https://marshall-jimmy.github.io/video-notes/《空洞骑士_丝之歌》的图形技术到底有多强？来听深度拆解!_BV1WGYv6oEyC/report.html)
 
 > GitHub 的仓库文件页不会渲染 HTML，所以报告走 GitHub Pages 发布；`summary.md` 在仓库里点开就是排好版的。
 

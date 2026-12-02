@@ -1,0 +1,139 @@
+{
+  "url": "https://www.bilibili.com/video/BV1WGYv6oEyC/",
+  "platform": "bilibili",
+  "kind": "video",
+  "title": "《空洞骑士: 丝之歌》的图形技术到底有多强？来听深度拆解!",
+  "author": "游戏设计哈基米",
+  "description": "【视频简介】\n《空洞骑士：丝之歌》凭什么被称作 2D 画质天花板？Acerola 逐帧拆解了它的渲染管线：看似手绘的 2D 画面，背后是顶点动画、动态调色板和巧妙的 3D 技巧在支撑。这个视频会带你进入图形工程师的视角，看懂那些「看起来简单」的角色是怎么动的、怎么发光的、为什么这么有电影感。对做 2D 或像素风游戏的你，这是一份顶级的视觉参考。\n\n【你将学到】\n1. 丝之歌如何用顶点动画让 2D 角色「活」起来\n2. 色板与后期调整如何统一画面质感\n3. 2D 场景里实现 3D 阴影与深度感的具体手法\n4. 光线、雾气与半透明材质在 2D 下的正确用法\n5. 从商业大作中提取可复用的渲染技巧\n\n编号：UN-307_f\n在线课表：https://gcnw76y7x5f3.feishu.cn/base/OP1jbJbGIaBmeisKLakcnwDZnMh?from=from_copylink\n学习进度追踪: https://gcnw76y7x5f3.feishu.cn/share/base/webpage/shrcngpjl4ljDbjl1ZfCNf0pv7e\n\nAcerola (https://www.youtube.com/watch?v=au9pce-xg5s)",
+  "music": null,
+  "stats": null,
+  "duration": 1705.13,
+  "duration_h": "28:25",
+  "size": "1920x1080",
+  "video": "C:\\Users\\cronu\\Documents\\Workspace\\vidsum_out\\《空洞骑士_丝之歌》的图形技术到底有多强？来听深度拆解!_BV1WGYv6oEyC\\source.mp4",
+  "workdir": "C:\\Users\\cronu\\Documents\\Workspace\\vidsum_out\\《空洞骑士_丝之歌》的图形技术到底有多强？来听深度拆解!_BV1WGYv6oEyC",
+  "frames": [
+    {
+      "idx": 1,
+      "t": 40.0,
+      "ts": "00:40",
+      "file": "frames\\k01_00m40s.jpg"
+    },
+    {
+      "idx": 2,
+      "t": 44.0,
+      "ts": "00:44",
+      "file": "frames\\k02_00m44s.jpg"
+    },
+    {
+      "idx": 3,
+      "t": 96.0,
+      "ts": "01:36",
+      "file": "frames\\k03_01m36s.jpg"
+    },
+    {
+      "idx": 9,
+      "t": 235.0,
+      "ts": "03:55",
+      "file": "frames\\k09_03m55s.jpg"
+    },
+    {
+      "idx": 10,
+      "t": 320.0,
+      "ts": "05:20",
+      "file": "frames\\k10_05m20s.jpg"
+    },
+    {
+      "idx": 11,
+      "t": 400.0,
+      "ts": "06:40",
+      "file": "frames\\k11_06m40s.jpg"
+    },
+    {
+      "idx": 12,
+      "t": 466.0,
+      "ts": "07:46",
+      "file": "frames\\k12_07m46s.jpg"
+    },
+    {
+      "idx": 13,
+      "t": 504.0,
+      "ts": "08:24",
+      "file": "frames\\k13_08m24s.jpg"
+    },
+    {
+      "idx": 14,
+      "t": 562.0,
+      "ts": "09:22",
+      "file": "frames\\k14_09m22s.jpg"
+    },
+    {
+      "idx": 15,
+      "t": 570.0,
+      "ts": "09:30",
+      "file": "frames\\k15_09m30s.jpg"
+    },
+    {
+      "idx": 16,
+      "t": 748.0,
+      "ts": "12:28",
+      "file": "frames\\k16_12m28s.jpg"
+    },
+    {
+      "idx": 17,
+      "t": 786.0,
+      "ts": "13:06",
+      "file": "frames\\k17_13m06s.jpg"
+    },
+    {
+      "idx": 18,
+      "t": 792.0,
+      "ts": "13:12",
+      "file": "frames\\k18_13m12s.jpg"
+    },
+    {
+      "idx": 19,
+      "t": 800.0,
+      "ts": "13:20",
+      "file": "frames\\k19_13m20s.jpg"
+    },
+    {
+      "idx": 20,
+      "t": 1064.0,
+      "ts": "17:44",
+      "file": "frames\\k20_17m44s.jpg"
+    },
+    {
+      "idx": 21,
+      "t": 1290.0,
+      "ts": "21:30",
+      "file": "frames\\k21_21m30s.jpg"
+    },
+    {
+      "idx": 22,
+      "t": 1418.0,
+      "ts": "23:38",
+      "file": "frames\\k22_23m38s.jpg"
+    },
+    {
+      "idx": 23,
+      "t": 1616.0,
+      "ts": "26:56",
+      "file": "frames\\k23_26m56s.jpg"
+    }
+  ],
+  "contact_sheet": "contact_sheet.jpg",
+  "audio_chunks": [
+    {
+      "idx": 1,
+      "t0": 0.0,
+      "t1": 1705.13,
+      "ts0": "00:00",
+      "ts1": "28:25",
+      "file": "C:\\Users\\cronu\\Documents\\Workspace\\vidsum_out\\《空洞骑士_丝之歌》的图形技术到底有多强？来听深度拆解!_BV1WGYv6oEyC\\audio\\audio.mp3",
+      "bytes": 13642184
+    }
+  ],
+  "transcript": null,
+  "elapsed_sec": 460.5
+}
